@@ -41,7 +41,7 @@ npm run preview
 5. Configure authentication providers and email templates in Supabase.
 6. Implement and test authenticated server-backed flows before enabling real applicant, mentor or admin accounts.
 
-The current frontend is a demonstration-data build. It intentionally stores saved FAQs, guidance plans and sample enquiries in the current browser only. It does **not** contact mentors or counsellors, authenticate users, synchronise records to Supabase, or provide a production admin CMS yet. The schema is a starting point, not a claim that those integrations are live.
+The current frontend is a demonstration-data build. Saved FAQs, guidance plans and sample enquiries are stored in the current browser only. The account page supports optional Supabase email/password authentication when valid environment variables are configured. Mentor and counselling enquiries are not transmitted to a mentor or counsellor, and applicant content is not yet synchronised to Supabase. A production admin CMS, verified mentor onboarding, live scheduling and full database-backed applicant workspace still need to be implemented. The schema is a starting point, not a claim that those integrations are live.
 
 ## Content integrity
 

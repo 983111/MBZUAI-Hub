@@ -220,3 +220,24 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
 .counselling-form .consent-check{display:grid;grid-template-columns:17px 1fr;gap:10px;align-items:start;font-size:11px;line-height:1.7;color:#4f5c67;margin:20px 0}
 .counselling-form .consent-check input{width:15px;height:15px;margin:2px 0;accent-color:var(--blue)}
 @media(max-width:560px){.signed-in-row{align-items:flex-start;flex-direction:column;gap:4px}.counselling-choice button{grid-template-columns:28px 1fr}}
+
+
+/* Direct email contact page */
+.contact-email-page{max-width:900px;padding:12px 0 65px}
+.contact-email-intro{font-size:14px;line-height:1.85;color:var(--muted);max-width:680px;margin:18px 0 28px}
+.contact-email-intro a{color:var(--blue);font-weight:600}
+.contact-email-options{border-top:1px solid var(--line)}
+.contact-email-option{display:grid;grid-template-columns:42px 1fr 24px;gap:16px;align-items:start;padding:25px 0;border-bottom:1px solid var(--line);transition:color .18s}
+.contact-email-option:hover .contact-email-content strong,.contact-email-option:hover .contact-email-content em{color:var(--blue)}
+.contact-email-number{font-size:10px;color:#8996a0;padding-top:4px}
+.contact-email-content{display:grid;gap:9px}
+.contact-email-content strong{font-size:19px;font-weight:500;letter-spacing:-.025em;color:var(--ink)}
+.contact-email-content small{font-size:12px;line-height:1.8;color:var(--muted);max-width:620px}
+.contact-email-content em{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-style:normal;font-weight:600;color:var(--blue);margin-top:4px}
+.contact-email-arrow{color:#8996a0;margin-top:3px}
+.contact-email-note{max-width:700px;padding:27px 0;margin-top:12px;border-bottom:1px solid var(--line)}
+.contact-email-note p{font-size:12px;line-height:1.85;color:var(--muted);margin:12px 0 0}
+.contact-email-address{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;border-bottom:1px solid var(--line)}
+.contact-email-address>span{font-size:9px;letter-spacing:.13em;color:#8996a0;font-weight:700}
+.contact-email-address a{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--blue)}
+@media(max-width:560px){.contact-email-option{grid-template-columns:27px 1fr 18px;gap:10px;padding:21px 0}.contact-email-content strong{font-size:17px}.contact-email-address{align-items:flex-start;flex-direction:column;gap:9px}}

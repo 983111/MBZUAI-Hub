@@ -140,7 +140,7 @@ const faqs: FAQ[] = [
   {
     "category": "Screening",
     "question": "How should I approach the screening test, and what score is needed for a fee waiver?",
-    "answer": "A practical strategy is to work through the questions in sequence. If you are unsure about an answer, choose the option you consider most probable and move forward rather than spending too long on one question. Applicant-shared guidance for the screening process reports no negative marking and suggests that a score of at least 23 out of 40 may be needed to receive an application fee waiver. Treat the 23/40 figure and marking rule as community-reported guidance, not a guaranteed or officially confirmed cutoff; check the instructions and outcome communicated by MBZUAI for your application cycle. Reaching 23 correct answers is a realistic preparation target with consistent practice, but it does not guarantee a fee waiver.",
+    "answer": "Aim for at least 30 correct answers out of 40 for the application fee waiver. Treat this as applicant-shared guidance rather than an officially confirmed cutoff; check the instructions and outcome communicated by MBZUAI for your admission cycle. Work through the questions in sequence. Some questions can be solved within seconds if you already know the underlying concept, so do not spend the same amount of time on every question. For a genuinely difficult question, you can spend around two to three minutes if needed, but keep track of the time and move on when you are stuck. If you are unsure, choose the most probable option and continue. Applicant reports indicate no negative marking, but follow the marking instructions in your actual test.",
     "status": "Guidance"
   },
 
@@ -268,11 +268,12 @@ function Screening(){
    <div className="eyebrow">TEST-DAY STRATEGY</div>
    <h2>Attempt every question. Keep moving.</h2>
    <ul>
-    <li>Work through the questions in sequence.</li>
-    <li>If you are unsure, select the most probable answer and move forward instead of getting stuck.</li>
-    <li>Community-reported guidance says there is no negative marking, so attempt every question. Follow the marking instructions shown in your actual test.</li>
+    <li>Work through the questions in sequence. Some questions take only a few seconds when you already know the concept.</li>
+    <li>You can spend around <strong>2–3 minutes on a difficult question</strong> when it needs deeper thought, but do not let one question consume too much of your test time.</li>
+    <li>If you are unsure, select the most probable answer and move forward rather than leaving the question unanswered.</li>
+    <li>Applicant reports indicate no negative marking, so attempt every question if the instructions for your actual test confirm this.</li>
    </ul>
-   <p><strong>Fee-waiver benchmark:</strong> Applicant-shared guidance suggests aiming for at least <strong>23 correct answers out of 40</strong>. This is not an officially confirmed cutoff or a guarantee of a fee waiver.</p>
+   <p><strong>Fee-waiver target:</strong> Aim for at least <strong>30 correct answers out of 40</strong>. This is applicant-shared guidance, not an officially confirmed cutoff or a guarantee of a fee waiver.</p>
   </section>
   <section className="screening-stage">
    {!test?<div className="mock-intro">

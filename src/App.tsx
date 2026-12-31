@@ -136,7 +136,7 @@ const faqs: FAQ[] = [
     "question": "How quickly does the admissions team reply to emails?",
     "answer": "Applicants commonly report receiving replies within one or two working days, and many describe the admissions team as helpful when resolving application questions. Replies may take longer during weekends, holidays or busy periods. Be patient, include the relevant context in one clear message and avoid sending repeated emails about the same issue. For urgent or requirement-specific questions, contact the university directly rather than relying on community advice.",
     "status": "Guidance"
-  }
+  },
   {
     "category": "Screening",
     "question": "How should I approach the screening test, and what score is needed for a fee waiver?",

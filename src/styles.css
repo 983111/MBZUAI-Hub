@@ -491,3 +491,12 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
   grid-row:1 !important;
   align-self:center !important;
 }
+
+/* Mock test level selection */
+.mock-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin:30px 0 24px}
+.mock-choice{min-width:0;padding:22px 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mock-choice h3{margin:12px 0 8px;font-size:25px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.difficulty-label{display:inline-block;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.mock-choice p{min-height:52px;margin:14px 0 22px;font-size:13px;line-height:1.75;color:var(--muted)}
+.mock-back{display:inline-flex;margin:18px 0 0;padding:0;border:0;background:none;color:var(--blue);font-size:12px;cursor:pointer}
+@media(max-width:640px){.mock-choice-grid{grid-template-columns:1fr;gap:18px}.mock-choice p{min-height:0}.mock-facts{gap:12px}.mock-facts strong{font-size:23px}}

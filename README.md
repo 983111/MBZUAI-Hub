@@ -1,101 +1,203 @@
-# MBZUAI HUB — Admissions Guidance
+# MBZUAI Hub
 
-An independent applicant-support platform developed by **Think 42 AI Labs**. It is not affiliated with, endorsed by, or officially associated with Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).
+**Independent admissions guidance for applicants to the BSc in Artificial Intelligence at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).**
 
-## Current implementation
+Live website: **[mbzuai-hub-three.vercel.app](https://mbzuai-hub-three.vercel.app)**
 
-- Responsive React + TypeScript + Vite application.
-- BSc admissions overview, FAQs, funding guidance, screening practice, faculty hand-off and research information.
-- Google-authenticated counselling enquiries with two paths: a general query or a private application review.
-- Application review intake for CV, achievements, extracurricular activities and statement of purpose.
-- Private Supabase Storage for CV uploads; no public file URLs are created.
-- Supabase row-level security restricts counselling records and uploaded files to the submitting applicant; server-side email delivery uses a service-role Edge Function.
-- Google Apps Script sends the notification and (for application reviews) the CV attachment to `think42ailabs@gmail.com`.
+MBZUAI Hub is developed by **[Think 42 AI Labs](https://think42ailabs.me)**. It is an independent student-led resource and is **not affiliated with, endorsed by, or officially associated with MBZUAI**.
+
+> **Important:** Admissions requirements, deadlines, selection procedures, scholarships and assessment formats can change. This website provides independent guidance and applicant-reported observations; it does not represent the university or guarantee an admissions outcome. Always verify important information through MBZUAI's official website and direct communications.
+
+---
+
+## What the website includes
+
+| Section | Route | Purpose |
+|---|---|---|
+| Overview | `/` | Introduction to the hub and links to its main resources. |
+| Admissions FAQs | `/faqs` | Searchable and topic-filtered answers about applications, eligibility, screening, interviews, funding and English requirements. FAQ entries can be saved to a browser-local reading list. |
+| Funding | `/scholarships` | Overview of the undergraduate scholarship and the Tahnoon bin Zayed Scholarship in AI Excellence, with distinctions between published information and applicant reports. |
+| Screening preparation | `/screening` | Two original practice tests at easy and medium difficulty, with question navigation, answer selection, submission and score feedback. These are practice questions, not official MBZUAI exam questions. |
+| 2027 Applicant Reports | `/reported-insights` | A developing page separating official admissions information from unofficial observations about academic benchmarks, screening, interview shortlisting and estimated intake size. |
+| Faculty | `/faculty` | Introduction and a link to MBZUAI's official faculty directory. |
+| Research | `/research` | An overview of MBZUAI research directions, initiatives and selected research context. |
+| About us | `/about` | Information about Think 42 AI Labs and the independent nature of MBZUAI Hub. |
+| Counselling | `/counselling` | Contact options for general enquiries and application-review requests by email. |
+| Applicant workspace | `/dashboard` | Shows the FAQ reading list saved in the current browser. |
+| Account route | `/account` | Currently routes to the counselling page. |
+
+The main navigation links to the public guidance sections. The dashboard is available at its route but is not a cloud-synchronised account system.
+
+## Current functionality and data handling
+
+- **Responsive single-page application:** React, TypeScript and Vite, with client-side routing through React Router.
+- **Vercel Web Analytics:** The `<Analytics />` component is mounted in the shared application shell, so analytics can collect supported page-view and visitor information when deployed on Vercel and enabled for the project.
+- **FAQ reading list:** Saved FAQ questions are stored in the browser's `localStorage` under `hub-saved-faqs`. They are local to that browser and are not synced between devices or accounts.
+- **Practice tests:** Test answers and scores are handled in the page state. The mock tests are independently authored preparation material and are not connected to MBZUAI's assessment system.
+- **Counselling contact:** The counselling page opens the visitor's default email application using `mailto:` links addressed to `think42ailabs@gmail.com`. Visitors can choose a general enquiry or application-review subject and compose their message. The website does not currently submit a counselling form or upload CVs from the page.
+- **No applicant login is currently provided:** The current interface does not implement Google sign-in, a user account database, cloud-saved reading lists or an authenticated applicant portal.
+
+### About backend files in the repository
+
+The repository also contains Supabase schema, migration, client and Edge Function files from backend work. Their presence in the repository does **not** mean those services are currently wired into the live page. The current counselling interface uses email composition, and the current application does not call the Supabase sign-in or counselling-submission flow. Do not assume that a form submission, file upload or private applicant record is being created by the live website.
+
+---
+
+## Technology stack
+
+### Runtime dependencies
+
+- **React 18** — UI components.
+- **TypeScript** — application types.
+- **Vite 6** — local development and production build.
+- **React Router 6** — client-side routes.
+- **Lucide React** — interface icons.
+- **Vercel Analytics** — website analytics.
+- **Supabase JS** — included as a dependency for the repository's backend-related code; it is not currently used by the active page flow.
+
+### Project structure
+
+```text
+MBZUAI-Hub/
+├── src/
+│   ├── App.tsx                 # Pages, navigation, routes and application logic
+│   ├── styles.css              # Global styles and responsive page styling
+│   ├── main.tsx                # React application entry point
+│   ├── vite-env.d.ts           # Vite client types
+│   └── lib/
+│       └── supabase.ts         # Supabase client helper retained in the repository
+├── supabase/
+│   ├── schema.sql              # Database schema from backend implementation
+│   ├── migrations/             # Database migrations
+│   └── functions/              # Edge Function source
+├── google-apps-script/         # Email integration script source
+├── index.html                  # HTML document entry
+├── package.json                # Dependencies and scripts
+├── vite.config.ts              # Vite configuration
+├── tsconfig.json               # TypeScript configuration
+├── vercel.json                 # SPA route rewrite for Vercel
+├── .env.example                # Example browser environment variables
+└── README.md
+```
+
+---
 
 ## Run locally
 
-Requirements: Node.js 20+ and npm.
+### Requirements
+
+- Node.js 20 or later
+- npm
+
+### Install dependencies
 
 ```bash
 npm install
+```
+
+### Start the development server
+
+```bash
 npm run dev
 ```
 
-Build:
+Vite prints the local development URL in the terminal. The default is usually:
+
+```text
+http://localhost:5173
+```
+
+### Create a production build
 
 ```bash
 npm run build
+```
+
+This runs the TypeScript check and creates the production bundle in `dist/`.
+
+### Preview the production build locally
+
+```bash
 npm run preview
 ```
 
-## Configure Google sign-in and private counselling delivery
+---
 
-The counselling form is not production-ready until every step below is completed and tested.
+## Environment variables
 
-### 1. Supabase project
+The current public website does not require Supabase credentials for its active pages or email-composition links.
 
-1. Create a Supabase project.
-2. Open the SQL Editor and run `supabase/schema.sql`.
-3. Then run `supabase/migrations/20261231_private_counselling.sql`.
-4. Copy `.env.example` to `.env.local` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
-5. Add the same two public values to the Vercel project environment variables for Production and Preview as appropriate. Never put a service-role key in a `VITE_` variable.
+The repository's `.env.example` contains the following optional browser variables for the retained Supabase client helper:
 
-### 2. Google OAuth for applicants
+```env
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+```
 
-1. In Google Cloud Console, create or select a project and configure the OAuth consent screen.
-2. Create an OAuth Client ID of type **Web application**.
-3. In the authorised redirect URIs, add the Supabase callback URL shown in **Supabase → Authentication → Providers → Google**. It usually has the form `https://YOUR_PROJECT_REF.supabase.co/auth/v1/callback`.
-4. Enable Google under **Supabase → Authentication → Providers**, then paste the Google Client ID and Client Secret.
-5. In **Supabase → Authentication → URL Configuration**, set the Site URL to `https://mbzuai-hub-three.vercel.app` and add these Redirect URLs:
-   - `https://mbzuai-hub-three.vercel.app/counselling`
-   - `http://localhost:5173/counselling` (local testing)
-6. If Google's OAuth consent screen is in Testing mode, add the test accounts that need to sign in. Publish/verify the consent screen as required before opening sign-in to all applicants.
+Only a Supabase publishable/anon key may be exposed to browser code. **Never** put a Supabase `service_role` key, private API key, email secret or other privileged credential in a `VITE_` variable or commit it to Git.
 
-The applicant uses Google only to authenticate their identity and email. This does not grant the website access to their Gmail inbox or Google Drive.
+If Supabase-backed features are reintroduced, document and test their authentication, database policies, storage permissions and server-side delivery before presenting them as active functionality.
 
-### 3. Gmail notification sender
+---
 
-The notification is sent from the Think 42 Google account using Google Apps Script, not from the applicant's account.
+## Vercel deployment
 
-1. Sign in to [Google Apps Script](https://script.google.com/) as `think42ailabs@gmail.com`.
-2. Create a new project and paste the contents of `google-apps-script/counselling-mailer.gs` into its editor.
-3. In **Project Settings → Script Properties**, add:
-   - Property: `COUNSELLING_WEBHOOK_SECRET`
-   - Value: a long, random secret (at least 32 random bytes).
-4. Deploy → **New deployment** → type **Web app**.
-5. Set **Execute as** to **Me** and **Who has access** to **Anyone**, then deploy and authorise the requested Mail permission. Copy the deployed Web App URL ending in `/exec`.
-6. In Supabase, open **Edge Functions → Secrets** (or use the CLI) and set:
-   - `GOOGLE_APPS_SCRIPT_URL` = the deployed `/exec` URL
-   - `GOOGLE_APPS_SCRIPT_SECRET` = the exact same random secret stored in Apps Script
-7. Deploy the Edge Function from the repository root:
-   ```bash
-   supabase functions deploy submit-counselling
-   ```
-   Supabase supplies `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY` to the function runtime. Do not expose these server-side values in the browser.
+The project is configured for Vercel.
 
-The Apps Script web app endpoint is publicly reachable because Supabase must call it server-to-server. It rejects requests without the shared secret. Keep that secret private and rotate it in both places if it is ever exposed.
+1. Import the GitHub repository `983111/MBZUAI-Hub` into Vercel.
+2. Use the following build settings:
+   - **Framework preset:** Vite
+   - **Build command:** `npm run build`
+   - **Output directory:** `dist`
+   - **Install command:** `npm install`
+3. Deploy the project.
+4. The included `vercel.json` rewrites application routes to `index.html`, allowing direct visits and refreshes on routes such as `/reported-insights` and `/screening`.
+5. Enable Web Analytics in the Vercel project dashboard if it is not already enabled. The application imports and renders `Analytics` from `@vercel/analytics/react` in the shared shell.
 
-### 4. Test before launch
+When the connected GitHub branch receives a new commit, Vercel can automatically build and deploy it according to the project's Git integration settings.
 
-- Sign in with a non-admin Google account and submit a test query.
-- Submit a test application review with a non-sensitive sample CV.
-- Confirm both emails arrive at `think42ailabs@gmail.com`, including the CV attachment for a review.
-- Confirm an applicant cannot read another applicant's counselling row or CV.
-- Check the Supabase Edge Function logs and Apps Script Executions if delivery fails.
-- Remove test submissions and test files before opening the form publicly.
+---
 
-## Privacy and review scope
+## Content and reporting standards
 
-The counselling inbox is restricted to the Think 42 team. For an application review, the applicant must explicitly consent before the team can consider sharing the submitted materials confidentially with selected students currently enrolled at MBZUAI who are helping prepare feedback. Do not promise that documents are never shared: that would contradict the disclosed student-review process. Do not forward an applicant's documents beyond that review group or use them for marketing, public examples or testimonials without separate permission.
+MBZUAI Hub combines official references with independent explanations and applicant experiences. These categories must remain distinguishable:
 
-Google authentication verifies the submitting account; it does not itself make files private. Privacy depends on the private Storage bucket, the row-level security and Storage policies in the migration, server-side credentials, and the handling practices of everyone given access. Review retention and deletion practices before launch and delete CVs when they are no longer needed.
+1. **Official information** — statements supported by MBZUAI's own published pages or direct university communications.
+2. **Applicant reports** — experiences shared by individual applicants. These may be incomplete and are not university policy.
+3. **Community estimates** — informal figures or trends gathered from community discussions or surveys. They are not verified university statistics.
 
-## Deployment
+The **2027 Applicant Reports** page is explicitly provisional while the admission cycle is in progress. In particular, reported academic patterns, interview shortlisting observations and estimated seat counts must not be presented as confirmed admission rules or final outcomes.
 
-Deploy to Vercel with build command `npm run build` and output directory `dist`. The repository's `vercel.json` includes the React Router history rewrite.
+When updating admissions content:
 
-## Content integrity
+- Prefer current official MBZUAI pages for eligibility, deadlines, exam requirements, scholarship terms and selection procedures.
+- Link to the original official source near the relevant explanation.
+- Label applicant observations and estimates clearly.
+- Include the admission cycle and an update date when reporting time-sensitive trends.
+- Avoid turning a small or self-selected survey into a universal claim.
+- Do not imply affiliation with MBZUAI or guarantee admission, interviews, scholarships or fee waivers.
 
-Admissions requirements, deadlines, scholarship coverage and assessment formats can change. This platform provides independent guidance, not official university advice. Applicants should confirm current requirements through official MBZUAI communications.
+Useful official starting points:
 
-**Developed by Think 42 AI Labs.**
+- [MBZUAI Undergraduate Admissions](https://mbzuai.ac.ae/admissions/undergraduate-admissions)
+- [MBZUAI Admissions FAQs](https://mbzuai.ac.ae/about-us/frequently-asked-questions/admissions)
+
+---
+
+## Analytics and privacy notes
+
+Vercel Analytics is used for website-level traffic measurement. Analytics availability and the level of geographic detail depend on Vercel's product, configuration and applicable privacy controls.
+
+The FAQ reading list is stored locally in the visitor's browser. Clearing browser storage or using another browser/device may remove or make those saved items unavailable.
+
+The counselling page opens an email draft in the visitor's email application. The visitor chooses whether to send it. Do not ask applicants to email passwords, payment details or unnecessary sensitive identity information.
+
+Review the privacy notice and applicable data-protection requirements before collecting additional personal information or introducing forms, accounts, file uploads or third-party tracking.
+
+---
+
+## Project ownership
+
+**Developed by [Think 42 AI Labs](https://think42ailabs.me).**
+
+MBZUAI Hub is an independent admissions-guidance resource. It is not an official MBZUAI website and is not affiliated with, endorsed by or operated by the university.

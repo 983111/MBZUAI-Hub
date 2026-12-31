@@ -6,19 +6,108 @@ import { ArrowDownRight, ArrowRight, ArrowUpRight, BookOpen, Bookmark, BookmarkC
 type FAQ = {category:string; question:string; answer:string; status:'Guidance'|'Verify with university';};
 const disclaimer = 'MBZUAI HUB is an independent admissions guidance platform developed entirely by Think 42 AI Labs. It is not affiliated with, endorsed by, or officially associated with Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).';
 const faqs: FAQ[] = [
-{category:'Application',question:'What happens after I submit my application?',answer:'Start by checking the application portal and your email for a submission confirmation. The university may review your submitted information and contact you if additional documents or actions are required. The exact sequence, status labels and timing depend on the programme and admissions cycle. Use the official applicant portal and current admissions communications as the source of truth.',status:'Guidance'},
-{category:'Application',question:'How long does the application review take?',answer:'There is no universal review time that can be safely applied to every programme and cycle. Review timelines can vary with application volume, programme requirements and document completeness. Check the current admissions information and contact the admissions team if your application has been outside the stated timeframe.',status:'Verify with university'},
-{category:'Application',question:'What if my application status has not changed?',answer:'Confirm that all required sections and documents were submitted, check email spam folders, and review any messages in the applicant portal. If the published response window has passed, contact admissions with your application reference and a concise description of the issue. Do not submit a duplicate application unless instructed.',status:'Guidance'},
-{category:'Application',question:'Can I apply again after being rejected?',answer:'Reapplication rules and eligibility can depend on the programme and admission cycle. Review the current programme requirements before applying again. Use any feedback you received to identify concrete areas to strengthen, such as prerequisite knowledge, academic evidence or research fit. Confirm whether previous applicants must follow a particular process.',status:'Verify with university'},
-{category:'Screening',question:'What should I study for a screening assessment?',answer:'Begin with the topics explicitly listed in your invitation or official preparation material. Depending on the programme, useful foundations may include mathematics, programming, computer science concepts, probability and logical reasoning. This platform provides independent practice material; it is not an official MBZUAI syllabus or test replica.',status:'Guidance'},
-{category:'Screening',question:'What if I do not achieve the required screening score?',answer:'First, read the assessment communication carefully and confirm whether it describes a minimum threshold, a next step or an opportunity to retake. Do not assume that a retake, appeal or alternative assessment is available. Contact the admissions team for the policy that applies to your programme and cycle.',status:'Verify with university'},
-{category:'Interview',question:'How should I prepare for an admissions interview?',answer:'Review your submitted application, be ready to explain your academic choices and projects, and revisit the fundamentals relevant to your programme. Practise explaining your reasoning clearly rather than memorising scripts. For research degrees, be prepared to discuss research interests and relevant experience.',status:'Guidance'},
-{category:'Interview',question:'How many days after submission will I receive an interview invitation?',answer:'There is no reliable fixed number of days that applies to all applicants. An interview invitation may depend on programme review and selection decisions. Follow the timing communicated by the university for your cycle; applicant anecdotes should be treated as individual experiences, not guarantees.',status:'Verify with university'},
-{category:'Funding',question:'Does receiving an offer guarantee a scholarship?',answer:'Do not assume that admission and funding are the same decision. Scholarship eligibility, coverage and conditions are programme- and cycle-specific. Read the funding terms in your offer and official scholarship information before making financial commitments.',status:'Verify with university'},
-{category:'Funding',question:'What if I receive admission but no funding?',answer:'Review the offer conditions and any funding decision separately. Ask the university whether reconsideration, another funding route or deferral is possible; do not assume these options exist. Compare the full cost with confirmed funding before accepting an offer.',status:'Guidance'},
-{category:'English',question:'What if my English proficiency waiver is rejected?',answer:'Read the waiver decision to understand the reason and the deadline for satisfying the requirement. Check which tests and test formats are currently accepted for your programme, then ask admissions whether any alternative evidence is permitted. Acceptance rules can change, so use the current official policy.',status:'Guidance'},
-{category:'Eligibility',question:'Can applicants from a non-computer-science background apply?',answer:'Eligibility depends on the specific degree and programme prerequisites. Some programmes may accept a wider range of academic backgrounds while requiring evidence of mathematics, programming or related preparation. Compare your qualifications against the current official programme requirements rather than relying on a general rule.',status:'Verify with university'},
-
+  {
+    "category": "Application",
+    "question": "Does applying early help, and how do rolling decisions work?",
+    "answer": "Based on applicant reports and the patterns shared by applicants, applying early can help because your application enters the review process earlier. Early applicants may receive interview invitations and admission decisions before other applicants. Some applicants also believe that applying early improves their chances, but an earlier review is not a guarantee of admission. The application review can take around three months, depending on the application and the volume of applications being reviewed. If your documents are ready, submitting early is a sensible approach. Most offers are still expected around the published decision date.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "How long can my application take to be reviewed?",
+    "answer": "Applicant experiences suggest that a review can take up to around three months, although the timeline varies from one application to another. It depends on when you apply, whether your documents are complete and how the committee processes applications. Applying earlier gives your application more time to move through the review process. Keep checking your portal and email for messages from the university.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "What do the application portal statuses mean?",
+    "answer": "Applicants have reported seeing three main statuses: Processing, Under Review and Pending Screening Test or Pending Payment. Processing generally means that the application is still moving through the required steps. After you complete the screening test and receive a fee waiver, the application may move to Under Review. If you do not receive a fee waiver, you may need to pay the application fee before the status changes. Under Review means the application is being considered by the committee; it does not mean that a final decision has been made. These explanations reflect applicant observations and may not cover every portal situation.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "Should I email admissions repeatedly if my application is Under Review?",
+    "answer": "No. Under Review does not indicate that a decision has been made. Repeatedly emailing admissions just to ask for a status update is unlikely to speed up the review. The admissions team will generally contact you if they need additional documents or clarification. Contact them when you have a specific question, a missing requirement or a genuine issue that needs attention.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "How many offers have been made for the 2027 Early Action cycle?",
+    "answer": "Based on applicant reports available to our community, approximately 10 to 20 students were reported to have received offers during the 2027 Early Action period. This is an informal estimate, not a confirmed university figure. Most offers are expected to be communicated around the decision date. We have also seen estimates suggesting a combined Early Action and Regular Decision admission pool of around 140 to 150 students, but this figure is not confirmed. Regular Decision may account for more offers simply because its applicant pool is larger. Treat all these numbers as community estimates, not official statistics.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "When do interview invitations arrive, and does applying early mean I will be interviewed early?",
+    "answer": "Interview timelines differ between applicants. Applicants who submit early may be reviewed earlier and may receive interview invitations earlier. Exceptional candidates may also receive early interview invitations and, in some cases, offers before the main decision date. However, the date of your interview shortlist is not the deciding factor. Your interview performance and the overall assessment of your application matter much more. Some applicants have reported receiving an interview very close to the final decision date and still receiving an offer. If you applied early but have not received an invitation, do not assume that you have been rejected; an invitation may still arrive later. Nothing is guaranteed until you receive an official decision.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "Is an interview mandatory for admission?",
+    "answer": "Applicant reports from the 2025 and 2026 cycles suggest that no admitted student was known to have received an offer without an interview. For the 2027 cycle, applicant opinions are mixed: some believe offers may be made without an interview, while others believe the interview remains mandatory. We cannot confirm either position. Prepare for an interview if invited, and do not assume that the absence of an invitation means either acceptance or rejection. Follow the communication sent directly by the university.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "Does receiving an interview invitation mean I have a good chance of admission?",
+    "answer": "Being shortlisted for an interview is a positive indication that your application has progressed through an important stage and that the committee sees potential in your profile. It does not guarantee admission. The interview is a significant final stage of the process, so take it seriously and prepare to explain your academic background, projects, research, interests and claims in your application. The quality of your interview matters more than the date on which you were shortlisted.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "How should I prepare for the interview and self-introduction form?",
+    "answer": "Keep your passport, marksheets and other relevant documents ready so that you can respond quickly if requested. If you receive a self-introduction form, complete it carefully and accurately. Review everything you included in your application, including projects, GitHub repositories, research work and achievements. Be prepared to explain what you personally did, how your work functions and the decisions you made. The admissions team may ask detailed questions about anything you have claimed. Do not exaggerate or include work that you cannot substantiate.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "Can applicants be waitlisted, and does an interview affect that?",
+    "answer": "Some applicants from the previous cycle reported being waitlisted after completing an interview. Community reports also suggested that applicants who did not receive an interview invitation were rejected rather than waitlisted. These are observations from a limited number of applicant experiences, not a confirmed university rule. Do not treat them as a prediction of your own result.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Screening",
+    "question": "What if I score below 75 in the screening test?",
+    "answer": "Applicant discussions suggest that the screening test acts as one part of the evaluation process. Some applicants believe the committee considers the difficulty of the test and reviews applications in their wider context rather than relying only on the score. There have been reports of applicants receiving offers despite not achieving 75 or above, but we cannot verify every case or guarantee that a lower score will be overlooked. Do not reject yourself based on an assumed cutoff. Submit a strong, honest application and wait for the university's decision.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Eligibility",
+    "question": "Do I need 90% in Mathematics and my overall school results?",
+    "answer": "The admissions information applicants commonly refer to mentions a 90% academic benchmark across school results, including Mathematics. Applicant experiences suggest that scoring below 90% does not always lead to automatic rejection, although it may make admission more difficult. The committee may consider the wider academic record and application. A score below the stated benchmark is not a reason to assume that you have no chance, but you should present your academic background accurately and check the requirements applicable to your cycle.",
+    "status": "Guidance"
+  },
+  {
+    "category": "English",
+    "question": "Which English proficiency tests should I take, and can I receive a waiver?",
+    "answer": "Applicants have reported that a centre-based English proficiency examination is expected. Commonly discussed tests include TOEFL, IELTS and Cambridge English examinations. A waiver may be available in limited circumstances, such as when an applicant comes from a country where English is a first language and has studied in English at school for at least three years. These details are based on applicant understanding and may not cover every exception or current rule. Check the requirements for your admission cycle and ask the admissions team before relying on a waiver. Do not assume that studying in English alone automatically qualifies you.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "Can I submit another application using a different email address?",
+    "answer": "Do not submit duplicate applications using multiple email addresses. Your passport and other identifying details are already associated with your application. Applicant guidance shared with our community warns that duplicate applications may lead to application cancellation and could affect your ability to apply in a later cycle. Submit only one application for the cycle and contact admissions if you made a genuine mistake or need to correct information.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "Can I apply again in Regular Decision if I am rejected in Early Action?",
+    "answer": "Based on the applicant guidance shared with our community, a rejection in Early Action does not allow you to submit a fresh Regular Decision application in the same cycle. You would need to apply in the next admission cycle. Do not create another account or submit a duplicate application to try to enter the other round. If your situation is unusual, ask admissions to confirm the rule for your application.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "Can I defer my admission after receiving an offer?",
+    "answer": "A deferral may be considered when an admitted student has a serious reason for postponing enrolment. It is not automatic, and submitting a request does not guarantee approval. If you need to defer, contact the admissions team as soon as possible, explain the circumstances clearly and wait for written confirmation before making plans based on a deferred start date.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "How quickly does the admissions team reply to emails?",
+    "answer": "Applicants commonly report receiving replies within one or two working days, and many describe the admissions team as helpful when resolving application questions. Replies may take longer during weekends, holidays or busy periods. Be patient, include the relevant context in one clear message and avoid sending repeated emails about the same issue. For urgent or requirement-specific questions, contact the university directly rather than relying on community advice.",
+    "status": "Guidance"
+  }
 ];
 
 

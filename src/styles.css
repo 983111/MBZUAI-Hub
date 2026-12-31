@@ -198,3 +198,25 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
  .research-case{gap:10px}
  .research-link-gap{display:block;margin:12px 0 0}
 }
+
+
+/* Private counselling intake */
+.counselling-choice{display:grid;gap:0;margin:22px 0 30px;border-top:1px solid var(--line)}
+.counselling-choice button{display:grid;grid-template-columns:38px 1fr;gap:5px 12px;text-align:left;padding:18px 0;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink)}
+.counselling-choice button>span{grid-row:span 2;color:#8a959f;font-size:10px}
+.counselling-choice button strong{font-size:14px;font-weight:600}
+.counselling-choice button small{font-size:11px;line-height:1.7;color:var(--muted);max-width:490px}
+.counselling-choice button.selected strong,.counselling-choice button.selected>span{color:var(--blue)}
+.privacy-note{display:flex;gap:13px;padding:18px 0;margin:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--blue)}
+.privacy-note svg{flex-shrink:0;margin-top:2px}
+.privacy-note strong{font-size:13px;color:var(--ink)}
+.privacy-note p{font-size:11px;line-height:1.8;color:var(--muted);margin:7px 0 0}
+.google-signin{padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.google-signin p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 18px}
+.signed-in-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:10px;color:var(--muted);margin-bottom:18px}
+.signed-in-row button{border:0;background:transparent;color:var(--blue);font-size:10px;padding:5px}
+.field-hint{display:block;font-size:10px;color:var(--muted);margin-top:8px}
+.counselling-form input[type=file]{font-size:11px;border:0;padding:13px 0}
+.counselling-form .consent-check{display:grid;grid-template-columns:17px 1fr;gap:10px;align-items:start;font-size:11px;line-height:1.7;color:#4f5c67;margin:20px 0}
+.counselling-form .consent-check input{width:15px;height:15px;margin:2px 0;accent-color:var(--blue)}
+@media(max-width:560px){.signed-in-row{align-items:flex-start;flex-direction:column;gap:4px}.counselling-choice button{grid-template-columns:28px 1fr}}

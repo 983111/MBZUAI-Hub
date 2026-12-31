@@ -378,3 +378,81 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
     font-size:12px !important;
   }
 }
+
+
+/* Screening answer choices: distinct, readable option tiles. */
+.screening-stage .option-list {
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:12px !important;
+  width:100% !important;
+  margin-top:18px;
+}
+.screening-stage .option-list .option {
+  display:grid !important;
+  grid-template-columns:32px minmax(0,1fr) 18px !important;
+  align-items:center !important;
+  justify-content:stretch !important;
+  gap:12px !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:76px !important;
+  padding:14px 15px !important;
+  border:1px solid #cbd5df !important;
+  border-radius:4px !important;
+  background:#fff !important;
+  color:#17202a !important;
+  text-align:left !important;
+  white-space:normal !important;
+  line-height:1.55 !important;
+  overflow:visible !important;
+}
+.screening-stage .option-list .option>span:first-child {
+  display:grid !important;
+  place-items:center !important;
+  width:30px !important;
+  height:30px !important;
+  border:1px solid #b9c6d2 !important;
+  border-radius:4px !important;
+  background:#f2f5f8 !important;
+  color:#34495b !important;
+  font-size:12px !important;
+  font-weight:700 !important;
+  flex:none !important;
+}
+.screening-stage .option-list .option .option-text {
+  display:block !important;
+  min-width:0 !important;
+  color:#17202a !important;
+  font-size:13px !important;
+  line-height:1.6 !important;
+  overflow-wrap:anywhere !important;
+  white-space:normal !important;
+}
+.screening-stage .option-list .option:hover {
+  border-color:#7899b8 !important;
+  background:#f7faff !important;
+}
+.screening-stage .option-list .option.selected {
+  border:2px solid #174a78 !important;
+  background:#eef5fb !important;
+}
+.screening-stage .option-list .option.selected>span:first-child {
+  border-color:#174a78 !important;
+  background:#174a78 !important;
+  color:#fff !important;
+}
+.screening-stage .option-list .option>svg {
+  justify-self:end !important;
+  color:#174a78 !important;
+}
+@media(max-width:680px) {
+  .screening-stage .option-list {
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:9px !important;
+  }
+  .screening-stage .option-list .option {
+    min-height:62px !important;
+    padding:12px 13px !important;
+  }
+}

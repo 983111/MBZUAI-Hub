@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom';
-import { supabase, isSupabaseConfigured } from './lib/supabase';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, BookOpen, Bookmark, BookmarkCheck, BrainCircuit, CalendarDays, Check, CheckCircle2, ChevronDown, ChevronRight, CircleHelp, Clock3, Compass, FileCheck2, Filter, GraduationCap, Handshake, Landmark, Menu, MessageCircle, Microscope, Search, ShieldCheck, SlidersHorizontal, Sparkles, Users, Wallet, X } from 'lucide-react';
 
 type FAQ = {category:string; question:string; answer:string; status:'Guidance'|'Verify with university';};

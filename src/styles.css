@@ -634,3 +634,14 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
   .home-info-container { padding-left: 21px; padding-right: 21px; }
   .home-info-container .hero-note-wrap { padding-bottom: .875rem; }
 }
+
+
+/* About Think 42 AI Labs */
+.about-content{max-width:850px;border-top:1px solid var(--line);padding-top:25px}
+.about-content>p{font-size:14px;line-height:1.9;color:#65727d;margin:0 0 17px}
+.about-content .about-lead{font-size:18px;line-height:1.8;color:#334653;max-width:780px;margin-bottom:22px}
+.about-official-link{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-top:42px;padding:27px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-official-link h2{font:600 23px/1.3 'DM Sans',sans-serif;letter-spacing:-.025em;margin:10px 0 7px;color:#1b2b37}
+.about-official-link p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+.about-official-link .button{flex-shrink:0}
+@media(max-width:600px){.about-official-link{align-items:flex-start;flex-direction:column;gap:18px}.about-official-link .button{width:100%}}

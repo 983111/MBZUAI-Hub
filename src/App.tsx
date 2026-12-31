@@ -137,6 +137,13 @@ const faqs: FAQ[] = [
     "answer": "Applicants commonly report receiving replies within one or two working days, and many describe the admissions team as helpful when resolving application questions. Replies may take longer during weekends, holidays or busy periods. Be patient, include the relevant context in one clear message and avoid sending repeated emails about the same issue. For urgent or requirement-specific questions, contact the university directly rather than relying on community advice.",
     "status": "Guidance"
   }
+  {
+    "category": "Screening",
+    "question": "How should I approach the screening test, and what score is needed for a fee waiver?",
+    "answer": "A practical strategy is to work through the questions in sequence. If you are unsure about an answer, choose the option you consider most probable and move forward rather than spending too long on one question. Applicant-shared guidance for the screening process reports no negative marking and suggests that a score of at least 23 out of 40 may be needed to receive an application fee waiver. Treat the 23/40 figure and marking rule as community-reported guidance, not a guaranteed or officially confirmed cutoff; check the instructions and outcome communicated by MBZUAI for your application cycle. Reaching 23 correct answers is a realistic preparation target with consistent practice, but it does not guarantee a fee waiver.",
+    "status": "Guidance"
+  },
+
 ];
 
 
@@ -257,6 +264,16 @@ function Screening(){
  function chooseTest(level:'easy'|'medium'){setTest(level);setAnswers({});setSubmitted(false);setStarted(false);setIndex(0)}
  return <main className="page-wrap screening-page">
   <PageIntro eyebrow="SCREENING PREPARATION" title="Build the foundations. Practise your reasoning." description="Two original practice tests with different difficulty levels. These are independent practice questions, not official MBZUAI assessment questions."/>
+  <section className="screening-advice" aria-label="Screening test tips">
+   <div className="eyebrow">TEST-DAY STRATEGY</div>
+   <h2>Attempt every question. Keep moving.</h2>
+   <ul>
+    <li>Work through the questions in sequence.</li>
+    <li>If you are unsure, select the most probable answer and move forward instead of getting stuck.</li>
+    <li>Community-reported guidance says there is no negative marking, so attempt every question. Follow the marking instructions shown in your actual test.</li>
+   </ul>
+   <p><strong>Fee-waiver benchmark:</strong> Applicant-shared guidance suggests aiming for at least <strong>23 correct answers out of 40</strong>. This is not an officially confirmed cutoff or a guarantee of a fee waiver.</p>
+  </section>
   <section className="screening-stage">
    {!test?<div className="mock-intro">
     <div className="eyebrow">CHOOSE YOUR PRACTICE LEVEL</div><h2>Two mock tests. Two difficulty levels.</h2>

@@ -56,7 +56,7 @@ export default function AccountPage() {
         {isSupabaseConfigured&&<button className="text-link signout-link" onClick={signOut}>Sign out of current session</button>}
         <div className="account-note"><ShieldCheck size={16}/><span>Never share your application portal password with mentors or other applicants.</span></div>
       </section>
-      <aside className="account-side"><div className="eyebrow">ACCOUNT SETUP</div><h2>One place for your applicant resources.</h2><p>Once authentication and database policies are configured, this account can support saved resources, preparation progress and real mentorship workflows.</p><ul><li>Save useful admissions guidance</li><li>Keep track of preparation resources</li><li>Manage future mentor requests</li></ul><p className="muted">Independent platform · Think 42 AI Labs</p></aside>
+      <aside className="account-side"><div className="eyebrow">ACCOUNT SETUP</div><h2>One place for your applicant resources.</h2><p>Once authentication and database policies are configured, this account can support saved resources, preparation progress and future applicant support features.</p><ul><li>Save useful admissions guidance</li><li>Keep track of preparation resources</li><li>Manage future guidance enquiries</li></ul><p className="muted">Independent platform · Think 42 AI Labs</p></aside>
     </div>
   </main>;
 }

@@ -9,7 +9,7 @@ const faqs: FAQ[] = [
   {
     "category": "Screening",
     "question": "Are there on-site screening tests for applicants living in the UAE?",
-    "answer": "Applicant-shared information indicates that on-site screening tests may be available for people who are residents of the UAE, regardless of their original nationality. Applicants have also reported that UAE-based residents may be considered under a separate local-applicant quota. These details should be treated as community-reported guidance rather than a confirmed entitlement: residency status, test arrangements and any quota are subject to the university's current rules. If you live in the UAE, contact admissions to confirm whether you qualify and how to arrange the screening test.",
+    "answer": "Applicant-shared information indicates that on-site screening tests may be available for people who are residents of the UAE, regardless of their original nationality. Applicants have also reported that UAE-based residents may be considered under a separate local-applicant quota. Strong-profile applicants may contact the admissions team and ask to be considered for an on-site screening opportunity; this should be treated as a request, not an entitlement or guaranteed arrangement. These details are community-reported and subject to the university's current rules. Contact admissions to confirm whether you qualify and how to proceed.",
     "status": "Guidance"
   },
   {

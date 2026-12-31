@@ -594,3 +594,43 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
  .programme-note { margin: 0 auto; padding-top: 18px; padding-bottom: 18px; }
  .trust-strip { padding-top: 15px; padding-bottom: 15px; }
 }
+
+
+/* One shared alignment container for the three homepage information rows */
+.home-info-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.home-info-container .hero-note-wrap,
+.home-info-container .programme-note,
+.home-info-container .trust-strip {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+.home-info-container .hero-note-wrap {
+  padding-top: 0;
+  padding-bottom: 1rem;
+}
+.home-info-container .hero-note {
+  margin: 0;
+}
+.home-info-container .programme-note {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.home-info-container .trust-strip {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+@media (max-width: 560px) {
+  .home-info-container { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .home-info-container .hero-note-wrap { padding-bottom: .875rem; }
+}

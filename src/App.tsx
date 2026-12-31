@@ -7,6 +7,24 @@ type FAQ = {category:string; question:string; answer:string; status:'Guidance'|'
 const disclaimer = 'MBZUAI HUB is an independent admissions guidance platform developed entirely by Think 42 AI Labs. It is not affiliated with, endorsed by, or officially associated with Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).';
 const faqs: FAQ[] = [
   {
+    "category": "Screening",
+    "question": "Are there on-site screening tests for applicants living in the UAE?",
+    "answer": "Applicant-shared information indicates that on-site screening tests may be available for people who are residents of the UAE, regardless of their original nationality. Applicants have also reported that UAE-based residents may be considered under a separate local-applicant quota. These details should be treated as community-reported guidance rather than a confirmed entitlement: residency status, test arrangements and any quota are subject to the university's current rules. If you live in the UAE, contact admissions to confirm whether you qualify and how to arrange the screening test.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Interview",
+    "question": "What is Candidate Weekend, and will admitted students be invited?",
+    "answer": "For the previous admission cycle, applicants reported that some accepted students were invited to a fully funded Candidate Weekend lasting approximately two to three days. The reported programme gave students an opportunity to experience the campus, learn about student life and become familiar with the university environment. We have not found an official announcement confirming whether Candidate Weekend will take place in the 2027 cycle, who will be invited or what costs would be covered. Treat this as a description of last year's reported experience, not a promise that the event will be repeated.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "Is the personal statement video compulsory, and how long should it be?",
+    "answer": "Applicant experiences suggest that the personal statement video is not compulsory. Many successful applicants have shared videos that were clear and personal rather than cinematic or heavily edited. Focus on communicating your ideas, explaining your story and showing why you are applying. As a practical recommendation, aim for around two to three minutes and follow the instructions shown in your application portal for the relevant cycle.",
+    "status": "Guidance"
+  },
+  {
     "category": "Application",
     "question": "Does applying early help, and how do rolling decisions work?",
     "answer": "Based on applicant reports and the patterns shared by applicants, applying early can help because your application enters the review process earlier. Early applicants may receive interview invitations and admission decisions before other applicants. Some applicants also believe that applying early improves their chances, but an earlier review is not a guarantee of admission. The application review can take around three months, depending on the application and the volume of applications being reviewed. If your documents are ready, submitting early is a sensible approach. Most offers are still expected around the published decision date.",

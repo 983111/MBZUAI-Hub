@@ -556,3 +556,13 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
  .screening-stage .option-list{gap:10px!important}
  .screening-stage .option-list .option{padding:14px!important;gap:10px!important}
 }
+
+
+/* Screening strategy note */
+.screening-advice{max-width:100%;margin:0 0 30px;padding:23px 26px;border:1px solid #dce5eb;border-left:3px solid #477b9e;background:#f8fafb}
+.screening-advice h2{font:600 20px/1.35 'DM Sans',sans-serif;letter-spacing:-.02em;margin:9px 0 13px;color:#1c2b38}
+.screening-advice ul{margin:0;padding-left:19px;display:grid;gap:8px}
+.screening-advice li,.screening-advice p{font-size:12px;line-height:1.75;color:#536370}
+.screening-advice p{margin:14px 0 0;padding-top:12px;border-top:1px solid #e1e7eb}
+.screening-advice strong{color:#253b4d}
+@media(max-width:560px){.screening-advice{padding:18px 17px;margin-bottom:22px}.screening-advice h2{font-size:18px}}

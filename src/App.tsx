@@ -168,7 +168,6 @@ const questions = [
 {topic:'Python strings',q:'What is the value of "mbzuai"[1:4]?',options:['mbz','bzu','bzuai','zua'],answer:1,explain:'Slicing includes index 1 and stops before index 4, producing bzu.'},
 {topic:'Python lists',q:'After a=[2,4]; a.extend([6,8]), what is len(a)?',options:['2','3','4','6'],answer:2,explain:'extend adds both elements to the existing list, so its length is 4.'},
 {topic:'Python loops',q:'What is printed by: total=0; for k in range(1,5): total += k; print(total)?',options:['6','10','15','4'],answer:1,explain:'The loop adds 1+2+3+4, which equals 10.'},
-{topic:'Python dictionaries',q:'Given d={"x":3,"y":5}, what does d.get("z",0) return?',options:['None','KeyError','0','"z"'],answer:2,explain:'get() returns the supplied default when the key is absent.'},
 {topic:'Python mutability',q:'What is printed? a=[1,2]; b=a; b.append(3); print(a)',options:['[1,2]','[1,2,3]','[3]','Error'],answer:1,explain:'Both names refer to the same list object, so appending through b changes a too.'},
 {topic:'Algorithms',q:'An algorithm checks every pair among n distinct elements exactly once. What is its time complexity?',options:['O(1)','O(log n)','O(n)','O(n²)'],answer:3,explain:'There are n(n−1)/2 pairs, which grows quadratically.'},
 {topic:'Algorithms',q:'Which data structure follows the last-in, first-out rule?',options:['Queue','Stack','Heap','Graph'],answer:1,explain:'A stack removes the most recently added item first.'},

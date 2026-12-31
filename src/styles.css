@@ -500,3 +500,59 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
 .mock-choice p{min-height:52px;margin:14px 0 22px;font-size:13px;line-height:1.75;color:var(--muted)}
 .mock-back{display:inline-flex;margin:18px 0 0;padding:0;border:0;background:none;color:var(--blue);font-size:12px;cursor:pointer}
 @media(max-width:640px){.mock-choice-grid{grid-template-columns:1fr;gap:18px}.mock-choice p{min-height:0}.mock-facts{gap:12px}.mock-facts strong{font-size:23px}}
+
+
+/* Screening preparation page — refreshed editorial layout */
+.screening-page{max-width:1080px;padding-bottom:76px}
+.screening-page .page-intro{max-width:780px;margin-bottom:42px}
+.screening-page .page-intro h1{max-width:720px;line-height:1.12}
+.screening-stage{max-width:100%;margin:0 0 58px}
+.mock-intro{max-width:100%;padding:34px 0 38px;border-top:1px solid #dce2e8;border-bottom:1px solid #dce2e8}
+.mock-intro h2{font-size:clamp(28px,3.5vw,40px);line-height:1.16;margin:14px 0 13px}
+.mock-intro>p:not(.mock-disclaimer){font-size:14px;max-width:690px;line-height:1.85}
+.mock-choice-grid{gap:48px;margin:34px 0 28px}
+.mock-choice{padding:26px 0 28px;border-top:2px solid #d5dde5;border-bottom:1px solid #d5dde5}
+.mock-choice h3{font-size:28px;margin:14px 0 8px}
+.mock-choice p{font-size:14px;line-height:1.8;min-height:76px;max-width:430px}
+.mock-choice .button{min-height:46px;padding:12px 18px;display:inline-flex;align-items:center;gap:10px}
+.difficulty-label{padding:5px 9px;background:#f0f4f8;border-radius:2px;letter-spacing:.08em}
+.screening-stage .test-panel{padding:0 0 36px;border:0}
+.test-top{padding:15px 0;border-top:1px solid #dce2e8;border-bottom:1px solid #dce2e8;font-size:11px}
+.mock-progress-meta{margin:30px 0 11px;font-size:12px}
+.screening-stage .progress-track{height:5px;margin-bottom:38px;background:#e9edf1}
+.screening-stage .question-topic{font-size:11px;letter-spacing:.12em;margin-bottom:12px}
+.screening-stage .test-question{font-size:clamp(21px,2.5vw,28px);line-height:1.45;max-width:850px;margin:0 0 22px;letter-spacing:-.02em;overflow-wrap:break-word}
+.question-prompt{max-width:900px;margin:0 0 28px}
+.question-prompt .test-question{margin-bottom:16px}
+.question-code{display:block;box-sizing:border-box;width:100%;max-width:100%;margin:0;padding:22px 24px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;background:#f4f7fa;border:1px solid #dce3ea;border-left:3px solid #547a9e;border-radius:3px;color:#1c2b3a;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;font-size:14px;line-height:1.85;font-weight:500}
+.question-code code{font:inherit;color:inherit;white-space:inherit}
+.screening-stage .option-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;margin:0!important}
+.screening-stage .option-list .option{box-sizing:border-box;grid-template-columns:34px minmax(0,1fr) 18px!important;gap:14px!important;min-height:82px!important;padding:17px 18px!important;border:1px solid #d5dde5!important;border-radius:3px!important;background:#fff!important;align-items:center!important}
+.screening-stage .option-list .option .option-text{font-size:14px!important;line-height:1.65!important;color:#202b36!important;overflow-wrap:anywhere!important}
+.screening-stage .option-list .option>span:first-child{width:30px!important;height:30px!important;background:#f3f6f8!important;border:1px solid #d5dde5!important;border-radius:3px!important;font-size:11px!important}
+.screening-stage .option-list .option:hover{border-color:#7896b2!important;background:#f8fbfe!important}
+.screening-stage .option-list .option.selected{border:1.5px solid #285b86!important;background:#f0f6fb!important}
+.screening-stage .option-list .option.selected>span:first-child{background:#285b86!important;border-color:#285b86!important;color:white!important}
+.screening-stage .test-controls{margin-top:34px;padding-top:22px;border-top:1px solid #e0e5ea}
+.screening-stage .test-controls .button{min-height:46px;padding:12px 20px}
+.screening-stage .score-view{max-width:900px;padding:34px 0}
+.screening-stage .answer-review>div{padding:20px 0}
+.screening-stage .answer-review strong{font-size:13px}
+.screening-stage .answer-review p{font-size:13px;line-height:1.8}
+.mock-facts{max-width:760px}
+@media(max-width:700px){
+ .screening-page .page-intro{margin-bottom:28px}
+ .mock-choice-grid{grid-template-columns:1fr;gap:22px;margin:26px 0}
+ .mock-choice p{min-height:0}
+ .screening-stage .option-list{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+ .screening-stage .option-list .option{min-height:68px!important;padding:14px!important}
+ .screening-stage .option-list .option .option-text{font-size:13px!important}
+ .question-code{padding:16px;font-size:12px;line-height:1.8}
+ .screening-stage .test-question{font-size:21px}
+ .screening-stage .test-controls{gap:10px}
+ .screening-stage .test-controls .button{flex:1}
+}
+@media(min-width:701px) and (max-width:900px){
+ .screening-stage .option-list{gap:10px!important}
+ .screening-stage .option-list .option{padding:14px!important;gap:10px!important}
+}

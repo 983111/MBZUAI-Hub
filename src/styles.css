@@ -664,3 +664,19 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
 .reported-source-list>a>svg{color:#718391}
 .reported-last-updated{font-size:9px!important;letter-spacing:.1em;color:#84919a!important;margin-top:24px!important}
 @media(max-width:640px){.reported-section{padding:37px 0}.reported-disclaimer{padding-left:13px}.reported-section>h2{font-size:29px}}
+
+
+/* Privacy policy and terms pages */
+.legal-page{max-width:980px;padding-bottom:82px}
+.legal-page .page-intro{max-width:790px;margin-bottom:22px}
+.legal-updated{margin:0 0 28px;font-size:10px;letter-spacing:.11em;color:#7b8791}
+.legal-notice{max-width:900px;padding:20px 0 20px 19px;border-left:2px solid #285d84;margin:0 0 22px}
+.legal-notice>strong{font-size:13px;font-weight:650;color:var(--ink)}
+.legal-notice p{margin:9px 0 0;font-size:13px;line-height:1.85;color:#586672}
+.legal-section{max-width:900px;padding:29px 0;border-bottom:1px solid var(--line)}
+.legal-section h2{margin:0 0 12px;font-size:21px;font-weight:550;letter-spacing:-.025em;color:var(--ink)}
+.legal-section p{margin:0 0 12px;font-size:13px;line-height:1.9;color:#5e6b76}
+.legal-section p:last-child{margin-bottom:0}
+.legal-section a,.legal-notice a{color:#245b86;text-decoration:underline;text-underline-offset:3px}
+.legal-section code{font-size:12px;background:#f1f4f6;padding:2px 5px;border-radius:2px}
+@media(max-width:600px){.legal-page{padding-bottom:56px}.legal-notice{padding-left:14px}.legal-section{padding:23px 0}.legal-section h2{font-size:19px}}

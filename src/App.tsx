@@ -357,7 +357,7 @@ function UndergraduateScreening(){
    </section>}
   </section></section>
 function MscScreening(){
- const groups = [
+ const groups: {title:string;note:string;items:[string,string[]][]}[] = [
   {title:"Linear algebra",note:"Rank, spectral theory, vector spaces and matrix structure",items:[
    ["Let A be a real 5×7 matrix with rank 4. Which statement must hold?",["dim Null(A)=3 and dim Null(Aᵀ)=1","dim Null(A)=1 and dim Null(Aᵀ)=3","A has exactly 3 non-zero singular values and nullity 2","A has 5 linearly independent columns"]],
    ["Let A be a real square matrix satisfying A²=A. Which statement is necessarily true?",["Every eigenvalue is 1","A is diagonalizable over ℝ and its eigenvalues belong to {0,1}","A is invertible unless A=I","A is symmetric"]],

@@ -1,6 +1,6 @@
 # MBZUAI Hub
 
-**Independent admissions guidance for applicants to the BSc in Artificial Intelligence at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).**
+**Independent MBZUAI admissions guidance for undergraduate, Master’s and PhD applicants to Mohamed bin Zayed University of Artificial Intelligence.**
 
 Live website: **[mbzuai-hub-three.vercel.app](https://mbzuai-hub-three.vercel.app)**
 

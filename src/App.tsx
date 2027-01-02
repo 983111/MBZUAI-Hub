@@ -481,6 +481,7 @@ function MscScreening(){
    <p className="msc-footnote">Questions are independently authored. Reddit discussions inform topic selection only; actual or confidential exam questions have not been copied.</p>
   </section>
  </section>
+}
 function Screening(){
  const [track,setTrack]=useState<"ug"|"msc">("ug");
  return <main className="page-wrap screening-page">

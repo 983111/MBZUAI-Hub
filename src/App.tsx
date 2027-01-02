@@ -386,35 +386,36 @@ function Shell({children}:{children:React.ReactNode}) {
 }
 function PageIntro({eyebrow,title,description}:{eyebrow:string;title:string;description:string}){return <div className="page-intro"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{description}</p></div>}
 function Home(){return <><section className="hero"><div className="hero-copy"><div className="eyebrow">MBZUAI HUB · ADMISSIONS GUIDANCE</div><h1>Build your path<br/><em>into artificial intelligence.</em></h1><p>Independent MBZUAI admissions guidance for prospective undergraduate, Master’s and PhD applicants. Understand programme requirements, prepare with purpose and make informed decisions.</p><div className="hero-actions"><NavLink to="/faqs" className="button button-primary">Explore admissions <ArrowRight size={16}/></NavLink><NavLink to="/screening" className="button button-secondary">Start preparing</NavLink></div></div></section><div className="home-info-container"><div className="hero-note-wrap"><div className="hero-note">Independent guidance · Not affiliated with MBZUAI</div></div><section className="programme-note"><span>PROGRAMME COVERAGE</span><p>This hub provides admissions guidance for MBZUAI undergraduate, Master’s and PhD programmes.</p></section><section className="trust-strip"><span>MBZUAI ADMISSIONS GUIDANCE</span><div><span>BSc in Artificial Intelligence</span><i/><span>International applicants</span></div></section></div><section className="section application-dates">
- <div className="section-heading"><div><div className="eyebrow">FALL 2027 INTAKE</div><h2>Application dates<br/>at a glance.</h2></div><p>Published application opening dates and final deadlines. Graduate deadlines vary by programme, so check the correct row before applying.</p></div>
- <div className="application-date-group">
-  <div className="application-date-heading"><h3>Undergraduate</h3><span>BS in Artificial Intelligence</span></div>
-  <div className="application-date-row"><div><small>APPLICATION PORTAL OPENS</small><strong>7 September 2026</strong></div><div><small>EARLY ACTION DEADLINE</small><strong>1 November 2026</strong></div><div><small>REGULAR DECISION DEADLINE</small><strong>1 February 2027</strong></div></div>
-  <a className="text-link" href="https://mbzuai.ac.ae/admissions/undergraduate-admissions/" target="_blank" rel="noreferrer">Official undergraduate dates <ArrowUpRight size={14}/></a>
- </div>
- <div className="application-date-columns">
-  <div className="application-date-group">
-   <div className="application-date-heading"><h3>Master’s</h3><span>All MSc programmes</span></div>
-   <div className="application-date-list">
-    <div><span>Most MSc programmes</span><strong>7 Sep – 15 Dec 2026</strong></div>
-    <div><span>MSc Artificial Intelligence</span><strong>12 Oct – 15 Dec 2026</strong></div>
-    <div><span>MSc Computational Biology</span><strong>30 Sep 2026 – 22 Jan 2027</strong></div>
-    <div><span>Master in Applied AI (MAAI)</span><strong>7 Sep 2026 – 28 Feb 2027</strong></div>
-    <div><span>MSc Human-Computer Interaction</span><strong>23 Nov 2026 – 28 Feb 2027</strong></div>
-   </div>
-   <a className="text-link" href="https://mbzuai.ac.ae/admissions/graduate-masters-admissions/" target="_blank" rel="noreferrer">Official Master’s dates <ArrowUpRight size={14}/></a>
-  </div>
-  <div className="application-date-group">
-   <div className="application-date-heading"><h3>PhD</h3><span>All PhD programmes</span></div>
-   <div className="application-date-list">
-    <div><span>Most PhD programmes</span><strong>7 Sep – 15 Dec 2026</strong></div>
-    <div><span>PhD Artificial Intelligence</span><strong>12 Oct – 15 Dec 2026</strong></div>
-    <div><span>PhD Computational Biology</span><strong>30 Sep 2026 – 22 Jan 2027</strong></div>
-   </div>
-   <a className="text-link" href="https://mbzuai.ac.ae/admissions/graduate-phd-admissions/" target="_blank" rel="noreferrer">Official PhD dates <ArrowUpRight size={14}/></a>
+ <div className="section-heading"><div><div className="eyebrow">FALL 2027 INTAKE</div><h2>Application timeline.</h2></div><p>Opening dates, application deadlines and official decision dates for each programme group. All times are UAE time (GST).</p></div>
+ <div className="date-track date-track-ug">
+  <div className="date-track-top"><div><span className="date-kicker">01 / UNDERGRADUATE</span><h3>BSc in Artificial Intelligence</h3></div><a href="https://mbzuai.ac.ae/admissions/undergraduate-admissions/" target="_blank" rel="noreferrer">Official dates <ArrowUpRight size={14}/></a></div>
+  <div className="date-milestones">
+   <div><span className="date-dot"></span><small>PORTAL OPENS</small><strong>7 Sep 2026</strong></div>
+   <div><span className="date-dot"></span><small>EARLY ACTION DEADLINE</small><strong>1 Nov 2026</strong></div>
+   <div><span className="date-dot date-dot-result"></span><small>EARLY ACTION RESULTS</small><strong>15 Jan 2027</strong></div>
+   <div><span className="date-dot"></span><small>REGULAR DECISION DEADLINE</small><strong>1 Feb 2027</strong></div>
+   <div><span className="date-dot date-dot-result"></span><small>REGULAR DECISION RESULTS</small><strong>1 Apr 2027</strong></div>
   </div>
  </div>
- <p className="application-dates-note">Dates are for the Fall 2027 admission cycle and are shown in UAE Gulf Standard Time (GST) where a time is specified by MBZUAI. Deadlines for most graduate programmes have passed; Computational Biology, MAAI and HCI deadlines remain later in the cycle. Always verify the programme page before submitting.</p>
+ <div className="date-track">
+  <div className="date-track-top"><div><span className="date-kicker">02 / MASTER’S</span><h3>All Master's programmes</h3></div><a href="https://mbzuai.ac.ae/admissions/graduate-masters-admissions/" target="_blank" rel="noreferrer">Official dates <ArrowUpRight size={14}/></a></div>
+  <div className="date-table-wrap"><table className="date-table"><thead><tr><th>Programme</th><th>Portal opens</th><th>Application deadline</th><th>Decision results</th></tr></thead><tbody>
+   <tr><td>Most MSc programmes</td><td>7 Sep 2026</td><td>15 Dec 2026</td><td><strong>31 Mar 2027</strong></td></tr>
+   <tr><td>MSc Artificial Intelligence</td><td>12 Oct 2026</td><td>15 Dec 2026</td><td><strong>31 Mar 2027</strong></td></tr>
+   <tr><td>MSc Computational Biology</td><td>30 Sep 2026</td><td>22 Jan 2027</td><td><strong>31 Mar 2027</strong></td></tr>
+   <tr><td>Master in Applied AI (MAAI)</td><td>7 Sep 2026</td><td>28 Feb 2027</td><td><strong>15 Apr 2027</strong></td></tr>
+   <tr><td>MSc Human-Computer Interaction</td><td>23 Nov 2026</td><td>28 Feb 2027</td><td><strong>15 May 2027</strong></td></tr>
+  </tbody></table></div>
+ </div>
+ <div className="date-track">
+  <div className="date-track-top"><div><span className="date-kicker">03 / DOCTORAL</span><h3>All PhD programmes</h3></div><a href="https://mbzuai.ac.ae/admissions/graduate-phd-admissions/" target="_blank" rel="noreferrer">Official dates <ArrowUpRight size={14}/></a></div>
+  <div className="date-table-wrap"><table className="date-table"><thead><tr><th>Programme</th><th>Portal opens</th><th>Application deadline</th><th>Decision results</th></tr></thead><tbody>
+   <tr><td>Most PhD programmes</td><td>7 Sep 2026</td><td>15 Dec 2026</td><td><strong>31 Mar 2027</strong></td></tr>
+   <tr><td>PhD Artificial Intelligence</td><td>12 Oct 2026</td><td>15 Dec 2026</td><td><strong>31 Mar 2027</strong></td></tr>
+   <tr><td>PhD Computational Biology</td><td>30 Sep 2026</td><td>22 Jan 2027</td><td><strong>31 Mar 2027</strong></td></tr>
+  </tbody></table></div>
+ </div>
+ <p className="application-dates-note">Decision dates are the University's published notification dates, not estimates of when individual applications may be reviewed. Deadlines and programme availability can change; verify details on the official programme page before applying.</p>
 </section><section className="section"><div className="section-heading"><div><div className="eyebrow">EXPLORE THE HUB</div><h2>Everything you need<br/>to prepare with clarity.</h2></div><p>Find practical information on eligibility, application stages, screening preparation, funding and academic research.</p></div><div className="service-grid">{[{n:'01',title:'Admissions FAQs',desc:'Understand application stages, requirements and common applicant questions.',to:'/faqs',icon:BookOpen},{n:'03',title:'Scholarships and funding',desc:'Review funding questions and the details to confirm before accepting an offer.',to:'/scholarships',icon:Wallet},{n:'04',title:'Screening preparation',desc:'Practise mathematics, programming, probability and logical reasoning.',to:'/screening',icon:BrainCircuit},{n:'05',title:'2027 applicant reports',desc:"Read undergraduate, master's and doctoral applicant experiences, interviews and admissions updates.",to:'/reported-insights',icon:FileCheck2},{n:'06',title:'Faculty and research',desc:'Explore AI research areas and learn how to assess academic interests.',to:'/faculty',icon:Microscope},{n:'06',title:'Applicant counselling',desc:'Organise your questions about programme choice and application preparation.',to:'/counselling',icon:MessageCircle}].map(x=><NavLink to={x.to} className="service-item" key={x.n}><div className="service-top"><span>{x.n}</span><x.icon size={19}/></div><h3>{x.title}</h3><p>{x.desc}</p><span className="text-link">Explore section <ArrowUpRight size={14}/></span></NavLink>)}</div></section><section className="section faq-preview"><div className="section-heading"><div><div className="eyebrow">START WITH A QUESTION</div><h2>Answers to common<br/>applicant concerns.</h2></div><NavLink to="/faqs" className="text-link">View all FAQs <ArrowRight size={15}/></NavLink></div><div className="preview-list">{rankedFaqs.slice(0,4).map(f=><details key={f.question}><summary>{f.question}<ChevronDown size={17}/></summary><p>{f.answer}</p></details>)}</div></section></>}
 function FAQs(){
  const [query,setQuery]=useState('');

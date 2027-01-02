@@ -391,6 +391,19 @@ function ReportedInsights(){return <main className="page-wrap reported-page">
   <p>MBZUAI has not published a confirmed total seat count for the 2027 undergraduate intake. A figure of approximately 140–150 places is circulating in applicant discussions, but it remains speculation and should not be treated as an official intake target.</p>
   <p>Some community members believe the intake could increase because the applicant pool appears to have grown this year. We have no official confirmation of an increase, and a higher number of applications does not necessarily mean that the university will expand the class size.</p>
  </section>
+ <section className="reported-section">
+  <div className="eyebrow">05 / ACADEMIC CULTURE</div><h2>Build subject knowledge before pursuing research</h2>
+  <p>Current students report that academic learning is the central priority during the early years of the undergraduate programme. Although research is strongly encouraged and highly visible across MBZUAI, students say the academic management has emphasized building solid subject knowledge and technical foundations before pursuing research work that can be considered credible. The expectation, as described by students, is to understand the fundamentals deeply rather than rush into research before being ready to contribute meaningfully.</p>
+  <p>Students also report that the curriculum includes a dedicated research course in the third year, giving undergraduates a more structured opportunity to engage with research methods and practice after developing their foundations.</p>
+  <div className="reported-observation"><span className="eyebrow">CURRENT STUDENT REPORTS · ACADEMIC EXPECTATIONS</span><p>Some current students have described a 100% attendance expectation being communicated at one stage. They now report that this requirement has reportedly been relaxed. We have not independently verified the current attendance policy or the precise conditions of any relaxation. Students should follow the latest instructions issued by their academic division and course instructors.</p></div>
+  <p>These accounts are based on information shared by current students with our community. They describe reported academic expectations and student experience, not a formal statement of university policy.</p>
+ </section>
+ <section className="reported-section">
+  <div className="eyebrow">06 / CAMPUS HOUSING</div><h2>On-campus dorms and roommate matching</h2>
+  <p>Feedback shared by current students about MBZUAI's on-campus accommodation has been overwhelmingly positive. Nearly all students who have shared their experience with our community have spoken favourably about their dorm rooms. Students describe two-person shared rooms with the facilities they need for comfortable day-to-day living, making the accommodation feel like a place they can settle into as a home during their studies.</p>
+  <p>Students also report that roommate assignments take personal habits and preferences into account through a short questionnaire. Questions may cover usual sleeping and waking times, whether someone is a night owl or an early-morning studier, preferred room lighting, and whether they are comfortable with music playing in the room. The reported aim is to match roommates whose routines and living preferences are reasonably compatible.</p>
+  <div className="reported-observation"><span className="eyebrow">CURRENT STUDENT REPORTS · RESIDENTIAL EXPERIENCE</span><p>The positive feedback and roommate questionnaire details are based on student accounts shared with our community. Room layouts, included facilities, assignment procedures and availability may vary; applicants should confirm current accommodation arrangements directly with MBZUAI.</p></div>
+ </section>
  <section className="reported-section reported-sources">
   <div className="eyebrow">HOW TO INTERPRET THIS PAGE</div><h2>Evidence, not predictions.</h2>
   <p>We will update this page as more verifiable information becomes available. Until MBZUAI publishes a policy, statistic or final decision, applicant observations should be treated as provisional. Always follow the requirements and deadlines communicated directly by the university.</p>
@@ -398,7 +411,7 @@ function ReportedInsights(){return <main className="page-wrap reported-page">
    <a href="https://mbzuai.ac.ae/admissions/undergraduate-admissions" target="_blank" rel="noreferrer"><span>01</span><div><strong>Undergraduate admissions</strong><small>Eligibility, exam topics, booking process, interviews and decision dates.</small></div><ArrowUpRight size={15}/></a>
    <a href="https://mbzuai.ac.ae/about-us/frequently-asked-questions/admissions" target="_blank" rel="noreferrer"><span>02</span><div><strong>Official admissions FAQ</strong><small>Academic expectations, GPA guidance and holistic application review.</small></div><ArrowUpRight size={15}/></a>
   </div>
-  <p className="reported-last-updated">PAGE STATUS · 31 DECEMBER 2026 · 2027 ADMISSIONS CYCLE IN PROGRESS</p>
+  <p className="reported-last-updated">PAGE STATUS · 2 JANUARY 2027 · 2027 ADMISSIONS CYCLE IN PROGRESS</p>
  </section>
 </main>}
 

@@ -1903,3 +1903,92 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
  .research-page .research-reading-grid{grid-template-columns:1fr}
  .research-page .research-ranking{grid-template-columns:1fr}
 }
+
+
+/* Research page corrections: open introduction and collision-proof pillar rows. */
+.research-page .research-intro-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(28px,4vw,56px);
+  align-items:start;
+  margin:34px 0 0;
+  padding:0 0 42px;
+  border:0;
+  border-bottom:1px solid #e2e7eb;
+  background:transparent;
+}
+.research-page .research-intro-grid p{
+  min-width:0;
+  max-width:none;
+  margin:0;
+}
+.research-page .research-intro-grid .research-lead-main{
+  padding:0;
+  border:0;
+  font-size:clamp(19px,2vw,24px);
+  line-height:1.58;
+}
+.research-page .research-intro-grid p:not(.research-lead-main){
+  font-size:14px;
+  line-height:1.9;
+}
+.research-page .research-grid-three{
+  display:block;
+  margin-top:30px;
+}
+.research-page .research-grid-three .pillar-row{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr);
+  gap:32px;
+  align-items:start;
+  padding:26px 0;
+  margin:0;
+  border-bottom:1px solid #e5e9ed;
+}
+.research-page .research-grid-three .pillar-category{
+  display:block;
+  min-width:0;
+  padding:4px 12px 0 0;
+  margin:0;
+  font-size:11px;
+  line-height:1.5;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:#71808b;
+  font-weight:600;
+  overflow-wrap:anywhere;
+}
+.research-page .research-grid-three .pillar-content{
+  min-width:0;
+  width:100%;
+}
+.research-page .research-grid-three .pillar-content h3{
+  margin:0 0 9px;
+  font-size:20px;
+  line-height:1.35;
+  font-weight:600;
+  letter-spacing:-.025em;
+  color:#263746;
+  overflow-wrap:break-word;
+}
+.research-page .research-grid-three .pillar-content p{
+  max-width:1000px;
+  margin:0;
+  font-size:13px;
+  line-height:1.85;
+  color:#687782;
+}
+@media(max-width:720px){
+ .research-page .research-intro-grid{
+   grid-template-columns:1fr;
+   gap:16px;
+   margin-top:25px;
+   padding-bottom:28px;
+ }
+ .research-page .research-grid-three .pillar-row{
+   grid-template-columns:minmax(0,1fr);
+   gap:9px;
+   padding:21px 0;
+ }
+ .research-page .research-grid-three .pillar-category{padding:0}
+}

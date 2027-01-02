@@ -483,15 +483,113 @@ function MscScreening(){
   </section>
  </section>
 }
+function PhdScreening(){
+ const groups: {title:string;note:string;items:[string,string[]][]}[] = [
+  {title:"Advanced mathematics and probability",note:"Linear algebra, calculus, statistical inference and stochastic reasoning",items:[
+   ["Let A be symmetric positive semidefinite. Which condition is equivalent to A being positive definite?",["All eigenvalues are nonnegative and at least one is positive","All eigenvalues are strictly positive","det(A)>0","tr(A)>0"]],
+   ["Let X have covariance Σ and Y=BX+b. What is Cov(Y)?",["BΣBᵀ","BᵀΣB","BΣ+Bᵀ","Σ+BᵀB"]],
+   ["For f(X)=log det(XᵀX), where X has full column rank, what is the gradient with respect to X?",["2X(XᵀX)⁻¹","X(XᵀX)⁻¹","2Xᵀ(XXᵀ)⁻¹","(XᵀX)⁻¹"]],
+   ["For i.i.d. observations with finite variance σ², what is the asymptotic distribution of √n(X̄−μ)?",["N(0,σ²)","N(μ,σ²/n)","N(0,σ²/n)","The exact distribution of X"]],
+   ["If X and Y are jointly Gaussian and Cov(X,Y)=0, which statement is true?",["They are independent","They are uncorrelated only when their means are zero","They must have equal variances","Their joint density cannot be factorised"]]
+  ]},
+  {title:"Programming, algorithms and data structures",note:"Correctness, complexity, recursion and graph algorithms",items:[
+   ["What lower bound applies to arbitrary comparison-based sorting in the worst case?",["Ω(n)","Ω(log n)","Ω(n log n)","Ω(n²)"]],
+   ["For T(n)=T(n/3)+T(2n/3)+Θ(n), which asymptotic bound follows?",["Θ(log n)","Θ(n)","Θ(n log n)","Θ(n²)"]],
+   ["A directed graph has negative edge weights but no negative cycles. Which algorithm computes single-source shortest paths in general?",["Dijkstra's algorithm","Bellman–Ford algorithm","Prim's algorithm","Kruskal's algorithm"]],
+   ["In a hash table using linear probing, what happens as the load factor approaches 1?",["Primary clustering becomes more severe","Expected probe count remains constant","All collisions disappear","The table behaves like separate chaining"]],
+   ["A recursive procedure makes two calls on inputs of size n−1 and performs Θ(1) additional work. What is its time complexity?",["Θ(n)","Θ(n log n)","Θ(2ⁿ)","Θ(n!)"]]
+  ]},
+  {title:"Machine learning theory and optimisation",note:"Generalisation, regularisation, loss functions and gradients",items:[
+   ["For binary logistic regression with logit z=wᵀx, p=σ(z), and y∈{0,1}, what is the per-example gradient of binary cross-entropy with respect to w?",["(p−y)x","(y−p)w","p(1−p)x","(p−y)w"]],
+   ["In an overparameterised linear model trained by gradient descent from zero initialisation on squared loss, which solution is selected under standard conditions?",["The minimum-Euclidean-norm interpolating solution","The maximum-norm interpolating solution","A uniformly random interpolating solution","The solution with the fewest nonzero residuals"]],
+   ["A model has low training error and high test error. Which intervention most directly targets high variance?",["Increase model capacity","Reduce regularisation","Use stronger regularisation or more representative training data","Train until training error is exactly zero"]],
+   ["For a differentiable convex function with an L-Lipschitz gradient, which is a standard sufficient constant step size for gradient descent convergence?",["η=1/L","η=L²","η=−L","η=1+L"]],
+   ["Which statement about standard Lloyd iterations for k-means is correct?",["Each iteration does not increase within-cluster sum of squares","Every iteration finds the global optimum","The objective is jointly convex in assignments and centroids","The algorithm is guaranteed to recover true labels"]]
+  ]},
+  {title:"Neural networks and deep learning",note:"Backpropagation, convolution, attention and optimisation",items:[
+   ["Why can a product of individually nonzero matrices in a deep linear network still yield a zero gradient for an earlier layer?",["A later matrix may be rank deficient and annihilate the backpropagated signal","Nonzero matrices always have zero determinant","The chain rule does not apply to matrix products","Linear networks cannot be differentiated"]],
+   ["A convolution uses input height H, kernel K, stride S and no padding. What is the output height?",["⌊(H−K)/S⌋+1","⌈H/S⌉+K","H−KS","⌊(H+K)/S⌋"]],
+   ["What distinguishes batch normalisation during training from inference in its standard formulation?",["Training uses batch statistics; inference uses accumulated running estimates","Training uses running estimates; inference uses labels","Inference requires gradients through the batch","The layer changes the number of channels"]],
+   ["In scaled dot-product attention, why is QKᵀ divided by √dₖ?",["To control the variance and magnitude of dot-product logits as key dimension grows","To make attention weights independent of the query","To guarantee sparse attention","To remove positional information"]],
+   ["For a softmax classifier, adding the same scalar to every logit produces what change in class probabilities?",["No change","All probabilities increase by that scalar","The largest class probability becomes 1","The probabilities are reversed"]]
+  ]},
+  {title:"Core computer science",note:"Complexity, operating systems, databases, architecture and distributed systems",items:[
+   ["Which relationship between complexity classes is known?",["P⊆NP","NP⊆P is proven","P=NP is proven","P and NP are disjoint"]],
+   ["Which normal form removes partial functional dependencies of non-prime attributes on candidate-key subsets?",["First normal form","Second normal form","Third normal form","Boyce–Codd normal form"]],
+   ["A system uses a write-back cache. Which event normally requires a dirty cache line to be written to the next memory level?",["Eviction or an explicit write-back","Every read hit","Every instruction decode","A cache hit on a clean line"]],
+   ["Which combination of conditions is required for deadlock to be possible in the Coffman model?",["Mutual exclusion, hold-and-wait, no preemption and circular wait","A process is in the ready state","Every resource is shareable","All processes have identical priorities"]],
+   ["What does linearizability require in a distributed system?",["Each operation appears atomic at a point between invocation and response, respecting real-time order","All replicas respond at exactly the same physical instant","Every read returns the newest value despite arbitrary network delay","Messages are delivered FIFO across all senders"]]
+  ]},
+  {title:"Programme-specific: vision, NLP, robotics and biology",note:"Prioritise the specialist topics on the exact doctoral programme page",items:[
+   ["In calibrated two-view geometry, corresponding image points x and x′ satisfy which epipolar constraint?",["x′ᵀFx=0","xᵀFx=1","x′=Fx for every scene point","det(F)=1"]],
+   ["For a pinhole camera, which transformation maps a 3D point in world coordinates to homogeneous image coordinates?",["x∼K[R|t]X","x=K⁻¹X+t","x∼[R|t]KX","x=KX+[R|t]"]],
+   ["What is a central motivation for subword tokenisation methods such as byte-pair encoding?",["Representing rare words as sequences of reusable subword units","Guaranteeing one token per semantic concept","Removing all out-of-vocabulary sequences using whole words only","Encoding syntax trees directly"]],
+   ["For a planar two-link manipulator, a singular configuration occurs when:",["The links are collinear and the Jacobian loses rank","Both joint angles are zero only if link lengths differ","The end effector is at the origin for every configuration","The joint velocities are both zero"]],
+   ["In the Benjamini–Hochberg procedure controlling false discovery rate q, sorted p-values p(1)≤…≤p(m) are compared against:",["(i/m)q","q/m for every i","q·m/i","1−q for every i"]]
+  ]}
+ ];
+ return <section className="msc-screening-content phd-screening-content">
+  <section className="msc-guide">
+   <div className="eyebrow">01 · DOCTORAL EXAM OVERVIEW</div><h2>Prepare for the shared foundations, then your research area.</h2>
+   <p>MBZUAI states that the PhD screening exam is mandatory and assesses advanced mathematics and programming, with machine learning and core computer-science topics for doctoral applicants. The exact subject mix depends on the doctoral programme. Use the official programme page for your concentration as the definitive syllabus.</p>
+   <p><a href="https://mbzuai.ac.ae/admissions/graduate-phd-admissions" target="_blank" rel="noreferrer">Official graduate PhD admissions and screening information</a> · <a href="https://mbzuai.ac.ae/academics/phd-programs" target="_blank" rel="noreferrer">Official PhD programme directory</a></p>
+   <div className="msc-note"><strong>Important distinction:</strong> This is not simply the MSc guide with a harder label. MBZUAI's PhD programme pages add machine-learning foundations and, for some concentrations, substantial programme-specific content. This guide consolidates published topics; it is not an official exam blueprint.</div>
+   <h3>What the official programme pages specify</h3>
+   <div className="msc-topic-grid">
+    <div><strong>Mathematics</strong><p>Depending on the programme: calculus, linear algebra, probability, statistics and, for Robotics, trigonometry. Be comfortable with matrix structure, multivariable derivatives, distributions and statistical reasoning.</p></div>
+    <div><strong>Programming</strong><p>Control flow, data structures, Python and recursion. Some programme pages additionally list algorithms, logic and object-oriented programming.</p></div>
+    <div><strong>Machine learning</strong><p>Classification, gradient descent, neural networks, optimisation, regression, ML theory and unsupervised learning. AI and CV pages also include convolution and dimensionality reduction.</p></div>
+    <div><strong>Computer science</strong><p>The PhD Computer Science page explicitly lists computational complexity, computer architecture, databases, distributed and parallel computing, operating systems and theory of computation.</p></div>
+    <div><strong>Computer vision</strong><p>Basic image processing, CNNs, representation learning and visual geometry. The doctoral concentration also develops into 3D vision, recognition, detection, segmentation and multimodal learning.</p></div>
+    <div><strong>Robotics</strong><p>Control, mechanics and mechatronics, supported by mathematics, algorithms and programming. The curriculum also covers motion planning, multi-robot systems, humanoid robotics and vision for autonomous robotics.</p></div>
+    <div><strong>Computational biology</strong><p>Bioinformatics, biology foundations, clinical data, data analysis, genomics and omics, network biology, precision medicine and statistics for biology.</p></div>
+    <div><strong>NLP and other AI concentrations</strong><p>Published NLP screening topics include linear algebra, probability, programming and machine learning. Check the current concentration page for its exact list rather than assuming every PhD track has identical specialist topics.</p></div>
+   </div>
+   <h3>What applicant reports add</h3>
+   <p>Public applicant discussions describe mathematics, Python/code-output questions, algorithms and data structures, with machine-learning questions reported by some doctoral candidates. One 2025 PhD discussion described mathematics, programming and ML portions; another report described calculus, linear algebra, probability, DSA and ML. These are individual recollections, not a reliable question count or guaranteed weighting.</p>
+   <p className="msc-source-links"><a href="https://www.reddit.com/r/MBZUAI/comments/1i5jznv/phd_entry_exam_questions/" target="_blank" rel="noreferrer">PhD entry-exam discussion · Jan 2025</a> · <a href="https://www.reddit.com/r/MBZUAI/comments/1kgvw4o/" target="_blank" rel="noreferrer">PhD Computer Vision preparation discussion · May 2025</a> · <a href="https://www.reddit.com/r/MBZUAI/comments/1x8yx5e/mbzuai_screening_test_for_grads/" target="_blank" rel="noreferrer">Graduate screening report · Oct 2026</a> · <a href="https://www.reddit.com/r/MBZUAI/comments/1p07cit/screening_exam/" target="_blank" rel="noreferrer">Screening exam topic recollection · Nov 2025</a></p>
+   <div className="msc-note"><strong>Format caution:</strong> Some applicants report 40 questions in 60 minutes, but this is not a universal official specification. Do not plan around a fixed question count, time limit, marking scheme or topic distribution unless it appears in your current exam invitation or portal instructions.</div>
+   <h3>Preparation sequence</h3>
+   <ol>
+    <li><strong>Secure the shared foundations:</strong> Linear algebra, calculus, probability, statistics, Python, recursion and core data structures.</li>
+    <li><strong>Study machine learning properly:</strong> Derive common losses and gradients, understand regularisation and generalisation, and compare supervised and unsupervised methods.</li>
+    <li><strong>Add core CS where listed:</strong> Complexity, operating systems, databases, architecture, distributed systems and theory of computation are explicitly named for the PhD Computer Science track.</li>
+    <li><strong>Specialise deliberately:</strong> Select the official topic list for Computer Vision, NLP, Robotics, Computational Biology or your chosen programme. Do not spend equal time on every specialist area.</li>
+    <li><strong>Practise under time pressure:</strong> Mix derivations, code tracing and conceptual questions. Use the question bank below as a demanding practice set, not as a prediction of the exam.</li>
+   </ol>
+   <h3>Recommended resources</h3>
+   <ul>
+    <li><a href="https://mml-book.github.io/" target="_blank" rel="noreferrer">Mathematics for Machine Learning</a> — mathematical foundations and optimisation.</li>
+    <li><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" target="_blank" rel="noreferrer">MIT OpenCourseWare 18.06 — Linear Algebra</a>.</li>
+    <li><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2014/" target="_blank" rel="noreferrer">MIT OpenCourseWare 18.05 — Probability and Statistics</a>.</li>
+    <li><a href="https://docs.python.org/3/tutorial/" target="_blank" rel="noreferrer">Python official tutorial</a>.</li>
+    <li><a href="https://cs231n.stanford.edu/" target="_blank" rel="noreferrer">Stanford CS231n</a> — deep learning for computer vision.</li>
+    <li><a href="https://web.stanford.edu/class/cs224n/" target="_blank" rel="noreferrer">Stanford CS224N</a> — natural language processing with deep learning.</li>
+    <li><a href="https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/" target="_blank" rel="noreferrer">MIT OpenCourseWare 6.006 — Introduction to Algorithms</a>.</li>
+   </ul>
+   <p className="msc-footnote">Official programme topic lists can change. Check the current PhD programme page and screening-exam knowledge article in your applicant portal before the test. A subset of applicants may also be invited to a technical interview; this guide is not a substitute for research and faculty-fit preparation.</p>
+  </section>
+  <section className="msc-question-bank">
+   <div className="eyebrow">02 · ADVANCED DOCTORAL QUESTION BANK</div><h2>Research-level foundations and specialist reasoning.</h2>
+   <p>30 original multiple-choice questions across mathematics, programming, machine learning, deep learning, core computer science and programme-specific areas. No solutions or answer key are provided.</p>
+   {groups.map((group,gi)=><section className="msc-question-group" key={group.title}>
+    <div className="msc-group-heading"><div><span>SECTION {gi+1}</span><h3>{group.title}</h3></div><p>{group.note}</p></div>
+    <ol className="msc-question-list">{group.items.map((item,qi)=><li key={qi}><div className="msc-question-text">{item[0]}</div><div className="msc-options">{item[1].map((option,oi)=><div key={oi}><span>{String.fromCharCode(65+oi)}.</span> {option}</div>)}</div></li>)}</ol>
+   </section>)}
+   <p className="msc-footnote">Questions are independently authored from public programme syllabi and foundational academic concepts. Applicant discussions inform topic selection only; confidential exam questions have not been copied.</p>
+  </section>
+ </section>
+}
 function Screening(){
- const [track,setTrack]=useState<"ug"|"msc">("ug");
+ const [track,setTrack]=useState<"ug"|"msc"|"phd">("ug");
  return <main className="page-wrap screening-page">
-  <PageIntro eyebrow="SCREENING PREPARATION" title="Choose your screening track." description="Separate preparation for undergraduate and master's applicants."/>
+  <PageIntro eyebrow="SCREENING PREPARATION" title="Choose your screening track." description="Separate preparation for undergraduate, master's and doctoral applicants."/>
   <div className="screening-track-tabs" role="tablist" aria-label="Screening preparation level">
    <button type="button" role="tab" aria-selected={track==="ug"} className={track==="ug"?"active":""} onClick={()=>setTrack("ug")}>Undergraduate</button>
    <button type="button" role="tab" aria-selected={track==="msc"} className={track==="msc"?"active":""} onClick={()=>setTrack("msc")}>MSc</button>
+   <button type="button" role="tab" aria-selected={track==="phd"} className={track==="phd"?"active":""} onClick={()=>setTrack("phd")}>PhD</button>
   </div>
-  {track==="ug"?<UndergraduateScreening/>:<MscScreening/>}
+  {track==="ug"?<UndergraduateScreening/>:track==="msc"?<MscScreening/>:<PhdScreening/>}
  </main>
 }
 

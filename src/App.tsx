@@ -156,7 +156,6 @@ const faqs: FAQ[] = [
     "answer": "The review process appears to have continued through the holiday period; updates reported for other programmes, including MSc admissions, indicate that admissions activity has not simply stopped for the holidays. However, 2 and 3 January are holidays, leaving approximately 10 days in the remaining Early Action period as of 2 January 2027. Based on the limited time left and the applicant updates currently available to our community, we think only a small number of additional interview invitations are likely. It is also possible that many of the remaining offers will go to applicants who have already been interviewed, with only a few new applicants being shortlisted. This is our assessment, not an official MBZUAI forecast or confirmation of how decisions will be made. If you receive a new Early Action interview invitation, please share an update in the applicant groups (without posting private application details). It helps other applicants understand how the process is progressing. Not receiving an invitation yet is not, by itself, a final decision.",
     "status": "Guidance"
   },
-,
   {
     "category":"MSc Admissions",
     "question":"What documents are required for an MBZUAI MSc application?",

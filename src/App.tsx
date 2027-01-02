@@ -144,6 +144,18 @@ const faqs: FAQ[] = [
     "answer": "Aim for at least 30 correct answers out of 40 for the application fee waiver. Treat this as applicant-shared guidance rather than an officially confirmed cutoff; check the instructions and outcome communicated by MBZUAI for your admission cycle. Work through the questions in sequence. Some questions can be solved within seconds if you already know the underlying concept, so do not spend the same amount of time on every question. For a genuinely difficult question, you can spend around two to three minutes if needed, but keep track of the time and move on when you are stuck. If you are unsure, choose the most probable option and continue. Applicant reports indicate no negative marking, but follow the marking instructions in your actual test.",
     "status": "Guidance"
   },
+  {
+    "category": "Screening",
+    "question": "Is the undergraduate screening examination compulsory? Are there SAT exemptions?",
+    "answer": "For undergraduate applicants, the screening examination is compulsory unless you meet both SAT conditions: a total SAT score of at least 1400 and an SAT Math score of at least 760. Meeting only one of these thresholds does not qualify for the reported exemption. If you are required to take the examination, complete it and submit it properly, following every instruction and exam rule. Applicant reports indicate that there have been no reported reschedules for examinations interrupted before completion, so do not assume that a replacement attempt will be arranged if the test stops midway. Applicants have also reported being required to pay the applicable fees. These are applicant-shared observations and may not cover every case; check the instructions and any written guidance in your own application portal. Before starting, ensure that your testing environment and connection meet the stated requirements, and do not leave the examination incomplete.",
+    "status": "Guidance"
+  },
+  {
+    "category": "Application",
+    "question": "I applied in Early Action but have not received an offer or interview invitation. Is the review still ongoing?",
+    "answer": "The review process appears to have continued through the holiday period; updates reported for other programmes, including MSc admissions, indicate that admissions activity has not simply stopped for the holidays. However, 2 and 3 January are holidays, leaving approximately 10 days in the remaining Early Action period as of 2 January 2027. Based on the limited time left and the applicant updates currently available to our community, we think only a small number of additional interview invitations are likely. It is also possible that many of the remaining offers will go to applicants who have already been interviewed, with only a few new applicants being shortlisted. This is our assessment, not an official MBZUAI forecast or confirmation of how decisions will be made. If you receive a new Early Action interview invitation, please share an update in the applicant groups (without posting private application details). It helps other applicants understand how the process is progressing. Not receiving an invitation yet is not, by itself, a final decision.",
+    "status": "Guidance"
+  },
 
 ];
 

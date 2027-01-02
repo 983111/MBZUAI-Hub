@@ -356,6 +356,7 @@ function UndergraduateScreening(){
  }}>{index===activeQuestions.length-1?'Submit test':'Next question'} <ArrowRight size={15}/></button></div></>}
    </section>}
   </section></section>
+}
 function MscScreening(){
  const groups: {title:string;note:string;items:[string,string[]][]}[] = [
   {title:"Linear algebra",note:"Rank, spectral theory, vector spaces and matrix structure",items:[

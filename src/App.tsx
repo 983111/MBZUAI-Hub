@@ -319,8 +319,8 @@ function UndergraduateScreening(){
  const score=activeQuestions.filter((q,i)=>answers[i]===q.answer).length;
  function reset(){setAnswers({});setSubmitted(false);setStarted(false);setIndex(0)}
  function chooseTest(level:'easy'|'medium'){setTest(level);setAnswers({});setSubmitted(false);setStarted(false);setIndex(0)}
- return <main className="page-wrap screening-page">
-  <PageIntro eyebrow="SCREENING PREPARATION" title="Build the foundations. Practise your reasoning." description="Two original practice tests with different difficulty levels. These are independent practice questions, not official MBZUAI assessment questions."/>
+ return <section className="screening-page-content">
+  
   <section className="screening-advice" aria-label="Screening test tips">
    <div className="eyebrow">TEST-DAY STRATEGY</div>
    <h2>Attempt every question. Keep moving.</h2>
@@ -355,9 +355,7 @@ function UndergraduateScreening(){
   } else setIndex(i=>i+1);
  }}>{index===activeQuestions.length-1?'Submit test':'Next question'} <ArrowRight size={15}/></button></div></>}
    </section>}
-  </section></main>
-}
-
+  </section></section>
 function MscScreening(){
  const groups = [
   {title:"Linear algebra",note:"Rank, spectral theory, vector spaces and matrix structure",items:[
@@ -372,7 +370,7 @@ function MscScreening(){
   ]},
   {title:"Calculus and optimisation",note:"Limits, multivariable derivatives, convexity and constrained extrema",items:[
    ["Evaluate lim(x→0) [eˣ−1−x−x²/2]/x³.",["0","1/6","1/2","Does not exist"]],
-   ["For f(x,y)=x²y+xy², determine det(Hf) at (1,1).",["−4","0","4","8"]],
+   ["For f(x,y)=x²y+xy², determine det(Hf) at (1,1).",["−12","−4","0","4"]],
    ["Let f(x)=xᵀQx on ||x||₂=1, where Q is real symmetric. The global maximum is:",["The largest eigenvalue of Q","The trace of Q","The determinant of Q","The sum of absolute eigenvalues"]],
    ["For f(x)=x⁴−4x³+4x², classify the stationary point at x=1.",["Strict local maximum","Strict local minimum","Saddle point","Inflection point with horizontal tangent"]],
    ["A differentiable function f is convex on ℝ and f′(a)=0. Which statement is guaranteed?",["a is a global minimiser","a is a strict global minimiser","f is constant","f has no other stationary point"]],
@@ -425,8 +423,8 @@ function MscScreening(){
    ["For a 5-stage ideal pipeline with no hazards and a long instruction stream, the maximum throughput speedup over an otherwise comparable non-pipelined processor approaches:",["2","3","5","10"]]
   ]}
  ];
- return <main className="page-wrap screening-page msc-screening">
-  <PageIntro eyebrow="MSC SCREENING PREPARATION" title="Prepare beyond the fundamentals." description="A rigorous preparation guide and advanced original question bank for MSc applicants. These are independent practice questions, not recalled or confidential exam questions."/>
+ return <section className="msc-screening-content">
+  
   <section className="msc-guide">
    <div className="eyebrow">01 · EXAM OVERVIEW</div><h2>Start with the programme's published syllabus.</h2>
    <p>For MSc AI and Machine Learning, MBZUAI lists Calculus, Linear Algebra, Probability and Statistics, alongside Algorithms, Control Flow, Data Structures, Logic, Object-Oriented Programming, Python and Recursion. Other MSc programmes may have additional subject-specific expectations. Check your own programme page and applicant portal.</p>
@@ -482,8 +480,7 @@ function MscScreening(){
    </section>)}
    <p className="msc-footnote">Questions are independently authored. Reddit discussions inform topic selection only; actual or confidential exam questions have not been copied.</p>
   </section>
- </main>
-}
+ </section>
 function Screening(){
  const [track,setTrack]=useState<"ug"|"msc">("ug");
  return <main className="page-wrap screening-page">

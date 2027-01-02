@@ -401,7 +401,7 @@ function MscScreening(){
    ["A connected undirected graph has 12 vertices and 17 edges. How many edges must be removed to obtain a spanning tree?",["4","5","6","7"]],
    ["A directed acyclic graph has a unique topological ordering. Which condition characterises this during Kahn's algorithm?",["Every step has exactly one unprocessed vertex with indegree zero","Every vertex has outdegree one","The graph is complete","Every pair of vertices is connected"]],
    ["A min-heap contains n distinct keys. What is the worst-case time to report the k smallest keys in sorted order using an auxiliary priority queue?",["Θ(k)","Θ(k log k)","Θ(k log n)","Θ(n log n)"]],
-   ["A hash table uses separate chaining with load factor α=n/m. Under uniform hashing, expected unsuccessful search time is:",["Θ(1) independent of α","Θ(α)","Θ(log α)","Θ(n log n)"]],
+   ["A hash table uses separate chaining with load factor α=n/m. Under uniform hashing, expected unsuccessful search time is:",["Θ(1) independent of α","Θ(1+α)","Θ(log α)","Θ(n log n)"]],
    ["Which recurrence describes worst-case comparisons of quicksort when the pivot is always the minimum?",["T(n)=T(n−1)+Θ(1)","T(n)=T(n−1)+Θ(n)","T(n)=2T(n/2)+Θ(n)","T(n)=T(n/2)+Θ(1)"]],
    ["For a connected graph with nonnegative edge weights, which algorithm guarantees a minimum spanning tree?",["Dijkstra's algorithm","Kruskal's algorithm","Bellman–Ford algorithm","Floyd–Warshall algorithm"]],
    ["An undirected graph has n vertices and is represented by an adjacency matrix. What is the time complexity of finding all neighbours of one vertex?",["Θ(1)","Θ(log n)","Θ(n)","Θ(|E|)"]]

@@ -2040,3 +2040,7 @@ body, button, input, select, textarea { font-family:'DM Sans',sans-serif; }
 .msc-options>div{font-size:14px;line-height:1.65;color:var(--text,#4b5563);overflow-wrap:anywhere}
 .msc-options span{font-weight:700;color:var(--ink,#171717);margin-right:5px}
 @media(max-width:700px){.msc-topic-grid,.msc-options{grid-template-columns:1fr}.msc-group-heading{display:block}.msc-group-heading p{text-align:left;max-width:none;margin-top:7px}.screening-track-tabs button{flex:1}.msc-question-list{padding-left:20px}}
+
+/* Graduate funding figures */
+.funding-amount{font-size:22px!important;font-weight:650;letter-spacing:-.035em;line-height:1.25;margin-top:8px!important;color:var(--text,#17232d)}
+@media(max-width:640px){.msc-topic-grid{grid-template-columns:1fr}.funding-amount{font-size:20px!important}}
